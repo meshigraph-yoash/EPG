@@ -2,7 +2,7 @@
 <settings>
   <!-- for detailed info about the settings see http://webgrabplus.com/documentation/configuration/webgrabconfigxml 
   and http://webgrabplus.com/sites/default/files/downloads/Misc/Documented_Configuration_Files_0.zip -->
-  <filename>C:\EPG\guide.xml</filename>
+ <filename>/config/guide.xml</filename>
   <mode></mode>
   <postprocess grab="y" run="n">rex</postprocess>
   <user-agent>Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36 Edg/91.0.864.59</user-agent>
