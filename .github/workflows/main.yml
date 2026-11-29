@@ -17,7 +17,7 @@ jobs:
 
       - name: Run WebGrab+Plus
         run: |
-          docker run --rm \
+          docker run --rm --network host --dns 8.8.8.8  \
             -v "${{ github.workspace }}:/config" \
             --entrypoint /bin/bash \
             lscr.io/linuxserver/webgrabplus:latest \
