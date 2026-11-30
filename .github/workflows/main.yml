@@ -2,7 +2,7 @@ name: Update EPG Daily
 
 on:
   schedule:
-    - cron: '0 4 * * *' # רץ אוטומטית כל יום ב-06:00 בבוקר שעון ישראל
+    - cron: '0 6 * * *' # רץ אוטומטית כל יום ב-06:00 בבוקר שעון ישראל
   workflow_dispatch: # מאפשר הרצה ידנית
 
 permissions:
