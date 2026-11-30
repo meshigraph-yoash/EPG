@@ -15,7 +15,7 @@
   <logging>on</logging>
   <retry time-out="10">4</retry>
   <!-- timespan 0 is one day -->
-  <timespan>0</timespan>
+  <timespan>6</timespan>
   <update>i</update>
   <!--
             Replace the next dummy channel entry with the channels you want.
