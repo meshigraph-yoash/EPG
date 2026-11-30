@@ -7,11 +7,48 @@
 [        ] thanks to Paul Weterings, Mat8861, Blackbear199, kevev and all the contributing users
 [        ] -------------------------------------------------------------------------------------
 [        ] 
-[        ] Job started at 30/11/2026 05:11:09
+[        ] Job started at 30/11/2026 09:06:46
 [  Debug ] 
-[  Debug ] Running  on: Unix 7.0.0.1020
+[  Debug ] Running  on: Unix 7.0.0.1018
 [  Debug ] Environment: 9.0.23
 [        ] 
 [  Info  ] Checking Internet ..
-[Error   ] No internet !! Cannot run without it
-[  Info  ] WG++ exit ..
+[  Info  ] Single timezones file created at : /config/timezonesdata.txt
+[  Info  ] siteini.pack is uptodate !
+[  Info  ] Using timezone file: /config/timezonesdata.txt
+[  Info  ] Reading config file: /config/WebGrab++.config.xml
+[  Info  ] For License request/update data, see WGLicense.log.txt
+[  Info  ] Checking License ..
+[  Info  ] -  UserName "your webgrab+plus username"
+[  Info  ] -  Program benefits setting "un_registered_user"
+[  Info  ] -  Consider registration !
+[  Debug ] 
+[  Info  ] found: /config/yes.co.il.ini -- Revision 04
+[  Debug ] xmltv input file - /config/guide.xml - found
+[  Debug ] 0 superfluous shows removed
+[  Info  ] Found existing channel (xmltv_id=Bollywood Movies) in the config file
+[  Info  ] 
+[  Info  ] 
+[  Info  ] 
+[  Info  ]       i=index  .=same  c=change  g=gab  r=replace  n=new
+[  Info  ] 
+[  Info  ] 
+[  Info  ] Group (0) :
+[  Info  ] update requested for - 1 - out of - 1 - channels for 1 day(s)
+[        ] 
+[  Info  ] (   1/1   ) YES.CO.IL -- chan. (xmltv_id=Bollywood Movies) -- mode Incremental
+[  Info  ] 
+[  Info  ]    Summary for update of       Bollywood Movies
+[  Info  ]      missing shows added       0
+[  Info  ]      changed shows updated     0
+[  Info  ]      new shows added           6
+[  Info  ]      unchanged shows inspected 0
+[  Info  ]      total after update        6
+
+[  Debug ] 
+[  Debug ] 6 shows in 1 channels
+[  Debug ] 0 updated shows
+[  Debug ] 6 new shows added
+[  Info  ] 
+[  Info  ] 
+[        ] Job finished at 30/11/2026 09:06:52 done in 5s
