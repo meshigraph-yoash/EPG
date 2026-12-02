@@ -17,15 +17,19 @@ jobs:
 
       - name: Run WebGrab+Plus
         run: |
-          docker run --rm --cap-add=NET_ADMIN --dns 8.8.8.8 \
+          docker run --rm --network host --dns 8.8.8.8 \
             -v "${{ github.workspace }}:/config" \
             --entrypoint /bin/bash \
             lscr.io/linuxserver/webgrabplus:latest \
             -c '
-              ip link add eth1 type dummy 2>/dev/null || true
-              ip addr add 10.255.255.1/24 dev eth1 2>/dev/null || true
-              ip link set eth1 up 2>/dev/null || true
-              /app/dotnet/dotnet /app/wg++/bin.net/WebGrab+Plus.dll "/config"
+              apt-get update -qq && apt-get install -y -qq strace >/dev/null 2>&1 || true
+              cd /app/wg++
+              if [ -f "./run.net.sh" ]; then
+                chmod +x ./run.net.sh
+                ./run.net.sh "/config"
+              else
+                strace -f -e trace=network,execve /app/dotnet/dotnet /app/wg++/bin.net/WebGrab+Plus.dll "/config" 2>&1 | tail -n 60
+              fi
             '
 
       - name: Commit and push updated EPG
@@ -35,5 +39,4 @@ jobs:
           git add .
           git commit -m "Auto update EPG" || exit 0
           git push
-
 
