@@ -19,17 +19,14 @@ jobs:
         run: |
           docker run --rm --network host --dns 8.8.8.8 \
             -v "${{ github.workspace }}:/config" \
+            -e PATH="/app/dotnet:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" \
             --entrypoint /bin/bash \
             lscr.io/linuxserver/webgrabplus:latest \
             -c '
-              apt-get update -qq && apt-get install -y -qq strace >/dev/null 2>&1 || true
+              apk add --no-cache strace >/dev/null 2>&1 || true
               cd /app/wg++
-              if [ -f "./run.net.sh" ]; then
-                chmod +x ./run.net.sh
-                ./run.net.sh "/config"
-              else
-                strace -f -e trace=network,execve /app/dotnet/dotnet /app/wg++/bin.net/WebGrab+Plus.dll "/config" 2>&1 | tail -n 60
-              fi
+              chmod +x ./run.net.sh
+              strace -f -e trace=network,execve ./run.net.sh "/config" 2>&1 | tail -n 55
             '
 
       - name: Commit and push updated EPG
@@ -39,4 +36,3 @@ jobs:
           git add .
           git commit -m "Auto update EPG" || exit 0
           git push
-
