@@ -7,11 +7,58 @@
 [        ] thanks to Paul Weterings, Mat8861, Blackbear199, kevev and all the contributing users
 [        ] -------------------------------------------------------------------------------------
 [        ] 
-[        ] Job started at 02/12/2026 08:50:28
+[        ] Job started at 02/12/2026 09:18:10
 [  Debug ] 
 [  Debug ] Running  on: Unix 7.0.0.1020
 [  Debug ] Environment: 9.0.23
 [        ] 
 [  Info  ] Checking Internet ..
-[Error   ] No internet !! Cannot run without it
-[  Info  ] WG++ exit ..
+[  Info  ] Single timezones file created at : /config/timezonesdata.txt
+[  Info  ] siteini.pack is uptodate !
+[  Info  ] Using timezone file: /config/timezonesdata.txt
+[  Info  ] Reading config file: /config/WebGrab++.config.xml
+[  Info  ] For License request/update data, see WGLicense.log.txt
+[  Info  ] Checking License ..
+[  Info  ] -  UserName "your webgrab+plus username"
+[  Info  ] -  Program benefits setting "un_registered_user"
+[  Info  ] -  Consider registration !
+[  Debug ] 
+[  Info  ] found: /config/yes.co.il.ini -- Revision 04
+[  Debug ] xmltv input file - /config/guide.xml - found
+[  Debug ] 61 superfluous shows removed
+[  Info  ] Found existing channel (xmltv_id=Bollywood Movies) in the config file
+[  Info  ] 
+[  Info  ] 
+[  Info  ] 
+[  Info  ]       i=index  .=same  c=change  g=gab  r=replace  n=new
+[  Info  ] 
+[  Info  ] 
+[  Info  ] Group (0) :
+[  Info  ] update requested for - 1 - out of - 1 - channels for 7 day(s)
+[        ] 
+[  Info  ] (   1/1   ) YES.CO.IL -- chan. (xmltv_id=Bollywood Movies) -- mode Incremental
+[  Debug ]    conflicting stoptime or duration in show starting at 02/12/2026 21:50
+[  Debug ]    stoptime 03/12/2026 00:15               corrected to 02/12/2026 23:30
+[  Debug ]    conflicting stoptime or duration in show starting at 03/12/2026 03:45
+[  Debug ]    stoptime 03/12/2026 05:45               corrected to 03/12/2026 05:40
+[  Debug ]    conflicting stoptime or duration in show starting at 04/12/2026 21:30
+[  Debug ]    stoptime 05/12/2026 00:25               corrected to 04/12/2026 23:55
+[  Debug ]    skipped : fully overlapping show from 05/12/2026 23:40
+[  Debug ]                                       to 05/12/2026 02:15
+[  Debug ]    conflicting stoptime or duration in show starting at 06/12/2026 02:15
+[  Debug ]    stoptime 06/12/2026 04:25               corrected to 06/12/2026 04:10
+[  Info  ] 
+[  Info  ]    Summary for update of       Bollywood Movies
+[  Info  ]      missing shows added       0
+[  Info  ]      changed shows updated     0
+[  Info  ]      new shows added           48
+[  Info  ]      unchanged shows inspected 0
+[  Info  ]      total after update        48
+
+[  Debug ] 
+[  Debug ] 48 shows in 1 channels
+[  Debug ] 0 updated shows
+[  Debug ] 48 new shows added
+[  Info  ] 
+[  Info  ] 
+[        ] Job finished at 02/12/2026 09:18:42 done in 31s
