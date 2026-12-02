@@ -17,19 +17,46 @@ jobs:
 
       - name: Run WebGrab+Plus
         run: |
+          cat << 'EOF' > /tmp/fake_ping.c
+          #define _GNU_SOURCE
+          #include <dlfcn.h>
+          #include <sys/socket.h>
+          #include <netinet/in.h>
+          #include <string.h>
+
+          int socket(int domain, int type, int protocol) {
+              int (*orig_socket)(int, int, int) = dlsym(RTLD_NEXT, "socket");
+              if (protocol == IPPROTO_ICMP || protocol == IPPROTO_ICMPV6) {
+                  return orig_socket(domain, SOCK_DGRAM, IPPROTO_UDP);
+              }
+              return orig_socket(domain, type, protocol);
+          }
+
+          ssize_t sendto(int sockfd, const void *buf, size_t len, int flags, const struct sockaddr *dest_addr, socklen_t addrlen) {
+              ssize_t (*orig_sendto)(int, const void *, size_t, int, const struct sockaddr *, socklen_t) = dlsym(RTLD_NEXT, "sendto");
+              int proto = 0;
+              socklen_t optlen = sizeof(proto);
+              getsockopt(sockfd, SOL_SOCKET, SO_PROTOCOL, &proto, &optlen);
+              if (proto == IPPROTO_UDP && dest_addr != NULL) {
+                  struct sockaddr_in addr;
+                  if (dest_addr->sa_family == AF_INET) {
+                      memcpy(&addr, dest_addr, sizeof(addr));
+                      if (addr.sin_port == 0) addr.sin_port = htons(53);
+                      return orig_sendto(sockfd, buf, len, flags, (struct sockaddr *)&addr, sizeof(addr));
+                  }
+              }
+              return orig_sendto(sockfd, buf, len, flags, dest_addr, addrlen);
+          }
+          EOF
+          gcc -shared -fPIC /tmp/fake_ping.c -o /tmp/fake_ping.so -ldl
+
           docker run --rm --dns 8.8.8.8 \
             -v "${{ github.workspace }}:/config" \
+            -v "/tmp/fake_ping.so:/tmp/fake_ping.so" \
+            -e LD_PRELOAD=/tmp/fake_ping.so \
             --entrypoint /bin/bash \
             lscr.io/linuxserver/webgrabplus:latest \
-            -c '
-              echo "--- Testing connectivity ---"
-              curl -I -s --max-time 5 http://webgrabplus.com | head -n 1 || echo "webgrabplus.com failed"
-              curl -I -s --max-time 5 http://dyndns.org | head -n 1 || echo "dyndns failed"
-              curl -I -s --max-time 5 https://yes.co.il | head -n 1 || echo "yes.co.il failed"
-              echo "--- Running WebGrab+Plus ---"
-              update-ca-certificates 2>/dev/null || true
-              /app/dotnet/dotnet /app/wg++/bin.net/WebGrab+Plus.dll "/config"
-            '
+            -c '/app/dotnet/dotnet /app/wg++/bin.net/WebGrab+Plus.dll "/config"'
 
       - name: Commit and push updated EPG
         run: |
@@ -38,3 +65,4 @@ jobs:
           git add .
           git commit -m "Auto update EPG" || exit 0
           git push
+
