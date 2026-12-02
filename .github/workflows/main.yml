@@ -17,6 +17,7 @@ jobs:
 
       - name: Run WebGrab+Plus with Auto-Retry
         run: |
+          SUCCESS=0
           for attempt in 1 2 3; do
             echo "--- Attempt $attempt of 3 ---"
             BEFORE_HASH=$(sha256sum guide.xml 2>/dev/null || echo "none")
@@ -99,12 +100,20 @@ jobs:
             AFTER_HASH=$(sha256sum guide.xml 2>/dev/null || echo "none")
             if [ "$BEFORE_HASH" != "$AFTER_HASH" ] && [ "$AFTER_HASH" != "none" ]; then
               echo "EPG updated successfully on attempt $attempt!"
+              SUCCESS=1
               break
             fi
 
-            echo "Update did not modify guide.xml. Waiting 120 seconds before retry..."
-            sleep 120
+            if [ $attempt -lt 3 ]; then
+              echo "Update did not modify guide.xml. Waiting 120 seconds before retry..."
+              sleep 120
+            fi
           done
+
+          if [ $SUCCESS -eq 0 ]; then
+            echo "ERROR: All 3 attempts failed to update guide.xml!"
+            exit 1
+          fi
 
       - name: Commit and push updated EPG
         run: |
