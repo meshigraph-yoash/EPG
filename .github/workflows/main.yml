@@ -19,7 +19,6 @@ jobs:
         run: |
           docker run --rm --dns 8.8.8.8 \
             -v "${{ github.workspace }}:/config" \
-            -e PATH="/app/dotnet:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" \
             --entrypoint /bin/bash \
             lscr.io/linuxserver/webgrabplus:latest \
             -c '
@@ -90,9 +89,7 @@ jobs:
           }
           EOF
               gcc -shared -fPIC /tmp/icmp_reply.c -o /tmp/icmp_reply.so -ldl
-              cd /app/wg++
-              chmod +x ./run.net.sh
-              LD_PRELOAD=/tmp/icmp_reply.so ./run.net.sh "/config"
+              LD_PRELOAD=/tmp/icmp_reply.so /app/dotnet/dotnet /app/wg++/bin.net/WebGrab+Plus.dll "/config"
             '
 
       - name: Commit and push updated EPG
