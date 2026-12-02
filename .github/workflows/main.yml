@@ -17,11 +17,8 @@ jobs:
 
       - name: Run WebGrab+Plus
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq slirp4netns uidmap
-          dockerd-rootless-setuptool.sh install || true
-          export DOCKER_HOST=unix:///run/user/$(id -u)/docker.sock
-          docker run --rm --dns 8.8.8.8 \
-            -v "${{ github.workspace }}:/config" \
+          podman run --rm --network slirp4netns --dns 8.8.8.8 \
+            -v "${{ github.workspace }}:/config:Z" \
             -e PATH="/app/dotnet:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" \
             --entrypoint /bin/bash \
             lscr.io/linuxserver/webgrabplus:latest \
