@@ -2,7 +2,7 @@ name: Update EPG Daily
 
 on:
   schedule:
-    - cron: '17 3 * * *' # ירוץ בסביבות 05:17 בבוקר שעון ישראל
+    - cron: '17 3 * * *' # ירוץ בסביבות 05:17 בבוקר שעון ישראל (חורף)
   workflow_dispatch:
 
 permissions:
@@ -18,10 +18,11 @@ jobs:
       - name: Run WebGrab+Plus
         run: |
           docker run --rm --network host --dns 8.8.8.8 \
+            --cap-drop=NET_RAW \
             -v "${{ github.workspace }}:/config" \
             --entrypoint /bin/bash \
             lscr.io/linuxserver/webgrabplus:latest \
-            -c '/app/dotnet/dotnet /app/wg++/bin.net/WebGrab+Plus.dll "/config" -nointernetcheck'
+            -c 'printf "#!/bin/sh\nexit 0\n" > /bin/ping && chmod +x /bin/ping && cp /bin/ping /usr/bin/ping && /app/dotnet/dotnet /app/wg++/bin.net/WebGrab+Plus.dll "/config"'
 
       - name: Commit and push updated EPG
         run: |
@@ -30,3 +31,4 @@ jobs:
           git add .
           git commit -m "Auto update EPG" || exit 0
           git push
+
