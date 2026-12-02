@@ -1,5 +1,5 @@
 ﻿[        ] WebGrab++ license request and update log
-[        ] 2026/12/02 09:27
+[        ] 2026/12/02 09:31
 [  Info  ] Username         : your webgrab+plus username
 [  Info  ] Registered EMail : your registered email address
 [  Info  ] License Password : your license password

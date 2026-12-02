@@ -5,9 +5,6 @@
     <icon src="https://www.yes.co.il/media/bsoc4ace/bollywood_movies.png" />
     <url>http://www.yes.co.il</url>
   </channel>
-  <programme start="20261202071000 +0000" stop="20261202093000 +0000" channel="Bollywood Movies">
-    <title lang="he">Mulk</title>
-  </programme>
   <programme start="20261202093000 +0000" stop="20261202120500 +0000" channel="Bollywood Movies">
     <title lang="he">Hum To Mohabbat Karega</title>
   </programme>

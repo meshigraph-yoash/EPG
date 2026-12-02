@@ -7,7 +7,7 @@
 [        ] thanks to Paul Weterings, Mat8861, Blackbear199, kevev and all the contributing users
 [        ] -------------------------------------------------------------------------------------
 [        ] 
-[        ] Job started at 02/12/2026 09:27:37
+[        ] Job started at 02/12/2026 09:31:39
 [  Debug ] 
 [  Debug ] Running  on: Unix 7.0.0.1020
 [  Debug ] Environment: 9.0.23
@@ -51,14 +51,14 @@
 [  Info  ]    Summary for update of       Bollywood Movies
 [  Info  ]      missing shows added       0
 [  Info  ]      changed shows updated     0
-[  Info  ]      new shows added           48
+[  Info  ]      new shows added           47
 [  Info  ]      unchanged shows inspected 0
-[  Info  ]      total after update        48
+[  Info  ]      total after update        47
 
 [  Debug ] 
-[  Debug ] 48 shows in 1 channels
+[  Debug ] 47 shows in 1 channels
 [  Debug ] 0 updated shows
-[  Debug ] 48 new shows added
+[  Debug ] 47 new shows added
 [  Info  ] 
 [  Info  ] 
-[        ] Job finished at 02/12/2026 09:28:11 done in 34s
+[        ] Job finished at 02/12/2026 09:32:12 done in 33s
