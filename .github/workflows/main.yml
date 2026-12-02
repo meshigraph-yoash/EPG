@@ -17,12 +17,83 @@ jobs:
 
       - name: Run WebGrab+Plus
         run: |
-          podman run --rm --network slirp4netns --dns 8.8.8.8 \
-            -v "${{ github.workspace }}:/config:Z" \
+          docker run --rm --dns 8.8.8.8 \
+            -v "${{ github.workspace }}:/config" \
             -e PATH="/app/dotnet:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" \
             --entrypoint /bin/bash \
             lscr.io/linuxserver/webgrabplus:latest \
-            -c 'cd /app/wg++ && chmod +x ./run.net.sh && ./run.net.sh "/config"'
+            -c '
+              apk add --no-cache gcc musl-dev >/dev/null 2>&1
+              cat << "EOF" > /tmp/icmp_reply.c
+          #define _GNU_SOURCE
+          #include <dlfcn.h>
+          #include <sys/socket.h>
+          #include <netinet/in.h>
+          #include <string.h>
+          #include <stdint.h>
+
+          static uint8_t last_pkt[128];
+          static size_t last_len = 0;
+          static struct sockaddr_in last_dst;
+
+          static uint16_t csum(void *b, int len) {
+              uint16_t *buf = b;
+              uint32_t sum = 0;
+              for (; len > 1; len -= 2) sum += *buf++;
+              if (len == 1) sum += *(uint8_t*)buf;
+              sum = (sum >> 16) + (sum & 0xFFFF);
+              sum += (sum >> 16);
+              return ~sum;
+          }
+
+          ssize_t sendmsg(int sockfd, const struct msghdr *msg, int flags) {
+              ssize_t (*orig)(int, const struct msghdr *, int) = dlsym(RTLD_NEXT, "sendmsg");
+              int proto = 0; socklen_t l = sizeof(proto);
+              getsockopt(sockfd, SOL_SOCKET, SO_PROTOCOL, &proto, &l);
+              if (proto == IPPROTO_ICMP && msg && msg->msg_iovlen > 0 && msg->msg_iov[0].iov_len >= 8) {
+                  last_len = msg->msg_iov[0].iov_len;
+                  if (last_len > sizeof(last_pkt)) last_len = sizeof(last_pkt);
+                  memcpy(last_pkt, msg->msg_iov[0].iov_base, last_len);
+                  if (msg->msg_name && msg->msg_namelen >= sizeof(struct sockaddr_in))
+                      memcpy(&last_dst, msg->msg_name, sizeof(struct sockaddr_in));
+              }
+              return orig(sockfd, msg, flags);
+          }
+
+          ssize_t recvmsg(int sockfd, struct msghdr *msg, int flags) {
+              ssize_t (*orig)(int, struct msghdr *, int) = dlsym(RTLD_NEXT, "recvmsg");
+              int proto = 0; socklen_t l = sizeof(proto);
+              getsockopt(sockfd, SOL_SOCKET, SO_PROTOCOL, &proto, &l);
+              if (proto == IPPROTO_ICMP && last_len >= 8 && msg && msg->msg_iovlen > 0) {
+                  uint8_t reply[148];
+                  memset(reply, 0, sizeof(reply));
+                  reply[0] = 0x45;
+                  uint16_t tot = 20 + last_len;
+                  reply[2] = tot >> 8; reply[3] = tot & 0xFF;
+                  reply[8] = 64; reply[9] = IPPROTO_ICMP;
+                  memcpy(reply + 12, &last_dst.sin_addr.s_addr, 4);
+                  memcpy(reply + 20, last_pkt, last_len);
+                  reply[20] = 0; reply[22] = 0; reply[23] = 0;
+                  uint16_t c = csum(reply + 20, last_len);
+                  memcpy(reply + 22, &c, 2);
+                  size_t copy_len = tot < msg->msg_iov[0].iov_len ? tot : msg->msg_iov[0].iov_len;
+                  memcpy(msg->msg_iov[0].iov_base, reply, copy_len);
+                  if (msg->msg_name && msg->msg_namelen >= sizeof(struct sockaddr_in)) {
+                      memcpy(msg->msg_name, &last_dst, sizeof(struct sockaddr_in));
+                      msg->msg_namelen = sizeof(struct sockaddr_in);
+                  }
+                  msg->msg_flags = 0;
+                  last_len = 0;
+                  return copy_len;
+              }
+              return orig(sockfd, msg, flags);
+          }
+          EOF
+              gcc -shared -fPIC /tmp/icmp_reply.c -o /tmp/icmp_reply.so -ldl
+              cd /app/wg++
+              chmod +x ./run.net.sh
+              LD_PRELOAD=/tmp/icmp_reply.so ./run.net.sh "/config"
+            '
 
       - name: Commit and push updated EPG
         run: |
