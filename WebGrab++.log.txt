@@ -7,7 +7,7 @@
 [        ] thanks to Paul Weterings, Mat8861, Blackbear199, kevev and all the contributing users
 [        ] -------------------------------------------------------------------------------------
 [        ] 
-[        ] Job started at 02/12/2026 09:31:39
+[        ] Job started at 03/12/2026 05:21:17
 [  Debug ] 
 [  Debug ] Running  on: Unix 7.0.0.1020
 [  Debug ] Environment: 9.0.23
@@ -25,7 +25,7 @@
 [  Debug ] 
 [  Info  ] found: /config/yes.co.il.ini -- Revision 04
 [  Debug ] xmltv input file - /config/guide.xml - found
-[  Debug ] 48 superfluous shows removed
+[  Debug ] 40 superfluous shows removed
 [  Info  ] Found existing channel (xmltv_id=Bollywood Movies) in the config file
 [  Info  ] 
 [  Info  ] 
@@ -37,8 +37,6 @@
 [  Info  ] update requested for - 1 - out of - 1 - channels for 7 day(s)
 [        ] 
 [  Info  ] (   1/1   ) YES.CO.IL -- chan. (xmltv_id=Bollywood Movies) -- mode Incremental
-[  Debug ]    conflicting stoptime or duration in show starting at 02/12/2026 21:50
-[  Debug ]    stoptime 03/12/2026 00:15               corrected to 02/12/2026 23:30
 [  Debug ]    conflicting stoptime or duration in show starting at 03/12/2026 03:45
 [  Debug ]    stoptime 03/12/2026 05:45               corrected to 03/12/2026 05:40
 [  Debug ]    conflicting stoptime or duration in show starting at 04/12/2026 21:30
@@ -47,18 +45,26 @@
 [  Debug ]                                       to 05/12/2026 02:15
 [  Debug ]    conflicting stoptime or duration in show starting at 06/12/2026 02:15
 [  Debug ]    stoptime 06/12/2026 04:25               corrected to 06/12/2026 04:10
+[  Debug ]    conflicting stoptime or duration in show starting at 07/12/2026 02:25
+[  Debug ]    stoptime 07/12/2026 05:15               corrected to 07/12/2026 04:25
+[  Debug ]    conflicting stoptime or duration in show starting at 07/12/2026 21:50
+[  Debug ]    stoptime 08/12/2026 00:25               corrected to 08/12/2026 00:00
+[  Debug ]    conflicting stoptime or duration in show starting at 08/12/2026 21:50
+[  Debug ]    stoptime 09/12/2026 00:00               corrected to 08/12/2026 23:20
+[  Debug ]    conflicting stoptime or duration in show starting at 09/12/2026 03:05
+[  Debug ]    stoptime 09/12/2026 05:25               corrected to 09/12/2026 05:05
 [  Info  ] 
 [  Info  ]    Summary for update of       Bollywood Movies
 [  Info  ]      missing shows added       0
 [  Info  ]      changed shows updated     0
-[  Info  ]      new shows added           47
+[  Info  ]      new shows added           70
 [  Info  ]      unchanged shows inspected 0
-[  Info  ]      total after update        47
+[  Info  ]      total after update        70
 
 [  Debug ] 
-[  Debug ] 47 shows in 1 channels
+[  Debug ] 70 shows in 1 channels
 [  Debug ] 0 updated shows
-[  Debug ] 47 new shows added
+[  Debug ] 70 new shows added
 [  Info  ] 
 [  Info  ] 
-[        ] Job finished at 02/12/2026 09:32:12 done in 33s
+[        ] Job finished at 03/12/2026 05:21:54 done in 37s

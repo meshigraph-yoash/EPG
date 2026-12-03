@@ -1,5 +1,5 @@
 ﻿[        ] WebGrab++ license request and update log
-[        ] 2026/12/02 09:31
+[        ] 2026/12/03 05:21
 [  Info  ] Username         : your webgrab+plus username
 [  Info  ] Registered EMail : your registered email address
 [  Info  ] License Password : your license password
@@ -7,7 +7,7 @@
 [        ] 
 [  Info  ] License request/update
 [  Info  ] Username 'your webgrab+plus username'
-[Warning ] A previous record dd 2026/12/02 for un_registered user 'your webgrab+plus username' found
+[Warning ] A previous record dd 2026/12/03 for un_registered user 'your webgrab+plus username' found
 [Warning ] Correct the username in the license request :
 [  Info  ] <license wg-username="your webgrab+plus username" registered-email="your registered email address" password="your license password" />
 [Warning ] License has expired !
