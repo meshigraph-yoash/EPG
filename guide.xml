@@ -5,214 +5,284 @@
     <icon src="https://www.yes.co.il/media/bsoc4ace/bollywood_movies.png" />
     <url>http://www.yes.co.il</url>
   </channel>
-  <programme start="20261203034500 +0000" stop="20261203054000 +0000" channel="Bollywood Movies">
-    <title lang="he">Great Grand Masti</title>
-  </programme>
-  <programme start="20261203054000 +0000" stop="20261203074500 +0000" channel="Bollywood Movies">
-    <title lang="he">Simran</title>
-  </programme>
-  <programme start="20261203074500 +0000" stop="20261203093500 +0000" channel="Bollywood Movies">
-    <title lang="he">Teraa Surroor</title>
-  </programme>
-  <programme start="20261203093500 +0000" stop="20261203120000 +0000" channel="Bollywood Movies">
-    <title lang="he">Saand Ki Aankh</title>
-  </programme>
-  <programme start="20261203120000 +0000" stop="20261203143000 +0000" channel="Bollywood Movies">
-    <title lang="he">Pal Pal Dil Ke Paas</title>
-  </programme>
-  <programme start="20261203143000 +0000" stop="20261203164000 +0000" channel="Bollywood Movies">
-    <title lang="he">Made in China</title>
-  </programme>
-  <programme start="20261203164000 +0000" stop="20261203190000 +0000" channel="Bollywood Movies">
-    <title lang="he">Ventilator</title>
-  </programme>
-  <programme start="20261203190000 +0000" stop="20261203210500 +0000" channel="Bollywood Movies">
-    <title lang="he">Lost</title>
-  </programme>
-  <programme start="20261203210500 +0000" stop="20261203233000 +0000" channel="Bollywood Movies">
-    <title lang="he">Shiddat</title>
-  </programme>
-  <programme start="20261204002500 +0000" stop="20261204023000 +0000" channel="Bollywood Movies">
-    <title lang="he">Haseena Parkar</title>
-  </programme>
-  <programme start="20261204023000 +0000" stop="20261204045000 +0000" channel="Bollywood Movies">
-    <title lang="he">Machine</title>
-  </programme>
   <programme start="20261204054500 +0000" stop="20261204080000 +0000" channel="Bollywood Movies">
-    <title lang="he">Half Girlfriend</title>
+    <title lang="he">חצי חברה</title>
+    <desc lang="he">דרמה. מדהאב ג'ה, סטודנט מביהאר, מתקבל לקולג' בדלהי, שם הוא מתאהב בריאה סומאני. הוא רוצה קשר רומנטי, אבל היא לא מעוניינת בדבר מלבד ידידות. עם: ארג'ון קאפור, שרהדה קאפור, בימוי: מוהיט סורי (הודו, 2017). ש.ח.(n)</desc>
   </programme>
   <programme start="20261204080000 +0000" stop="20261204094000 +0000" channel="Bollywood Movies">
-    <title lang="he">Poorna</title>
+    <title lang="he">פורנה</title>
+    <desc lang="he">הרפתקאות. מבוסס על סיפור אמיתי. פורנה היא ילדה בת 13 מכפר קטן. היא מגלה את אהבתה לטיפוס הרים, ומצטרפת למשלחת שמנסה להעפיל לפסגת האוורסט. עם: ראול בוס, אדיטי אינמדר, בימוי: ראול בוס (הודו, 2017). ש.ח.(n)</desc>
   </programme>
   <programme start="20261204094000 +0000" stop="20261204120000 +0000" channel="Bollywood Movies">
-    <title lang="he">Jabariya Jodi</title>
+    <title lang="he">זוג כפוי</title>
+    <desc lang="he">קומדיה. אבהי חוטף חתנים שמבקשים נדוניה ממשפחת הכלה ומחתן אותם בכפייה עם נשים אחרות. כשאהבת ילדותו שבה לחייו, הוא מחליט להשתנות. עם:סידהארט מלהוטרה, פאריניטי צ'ופרה, בימוי:פרשאנט סינג (הודו, 2019). ש.ח.(n)</desc>
   </programme>
   <programme start="20261204120000 +0000" stop="20261204142000 +0000" channel="Bollywood Movies">
-    <title lang="he">Sonchiriya</title>
+    <title lang="he">ציפור של זהב</title>
+    <desc lang="he">דרמת אקשן. כנופיית מתכננת לשדוד את הנדוניה בחתונה של עשירים. ראש הכנופיה נהרג בהיתקלות עם המשטרה ונוצרת עוינות בין שתי קבוצותיה. עם: סושאנט סינג, בהומי פקנדקר, בימוי: אבישק צ'אובי (הודו, 2019). ש.ח.(n)</desc>
   </programme>
   <programme start="20261204142000 +0000" stop="20261204170500 +0000" channel="Bollywood Movies">
-    <title lang="he">Holiday: A Soldier Is Never Off Duty</title>
+    <title lang="he">החופשה (2014)</title>
+    <desc lang="he">אקשן. קצין צבא מנסה לצוד טרוריסט, להרוס ארגון טרור ולעקוב אחרי תא רדום תחת פיקודו. עם: אקשיי קומר, סונקשי סינה, בימוי: א.ר. מורוגדוס (הודו, 2014). ש.ח.(n)</desc>
   </programme>
   <programme start="20261204170500 +0000" stop="20261204190000 +0000" channel="Bollywood Movies">
-    <title lang="he">Karwaan</title>
+    <title lang="he">הקרון</title>
+    <desc lang="he">דרמה. צעיר רואה באביו אחראי לריסוק חלומותיו. עם זאת, הוא מהרהר בשנאה ארוכת שנים זו כאשר הוא שומע על פטירתו בטרם עת של אביו. עם: אירפאן חאן, דולקר סלמאן, בימוי: אקרש חורנה (הודו, 2018). ש.ח.(n)</desc>
   </programme>
   <programme start="20261204190000 +0000" stop="20261204213000 +0000" channel="Bollywood Movies">
-    <title lang="he">Jigra</title>
+    <title lang="he">אמיצה (2024)</title>
+    <desc lang="he">פעולה. אחות אמיצה יוצאת למסע מסוכן להציל את אחיה שנכלא ונידון למוות על לא עוול בכפו. בדרכה היא מתמודדת עם פחדים, בגידות ומכשולים. עם: אליה בהאט, ווידאנג ראינה, בימוי: ואסאן באלה (הודו, 2024). ש.ח.(n)</desc>
   </programme>
-  <programme start="20261204213000 +0000" stop="20261204235500 +0000" channel="Bollywood Movies">
-    <title lang="he">Maidaan</title>
+  <programme start="20261204213000 +0000" stop="20261205002500 +0000" channel="Bollywood Movies">
+    <title lang="he">מגרש החלומות (2024)</title>
+    <desc lang="he">דרמת ספורט. סיפורו של מאמן נבחרת הכדורגל ההודית בשנות ה-50 וה-60, שהוביל את הקבוצה להישגים היסטוריים למרות קשיים רבים ולמרות מחלתו. עם: אג'אי דווגן, פרייה מאני, בימוי: אמיט רבינדרן שארמה (הודו, 2024). ש.ח.(n)</desc>
   </programme>
-  <programme start="20261204235500 +0000" stop="20261205021000 +0000" channel="Bollywood Movies">
-    <title lang="he">Badlapur</title>
+  <programme start="20261205002500 +0000" stop="20261205023000 +0000" channel="Bollywood Movies">
+    <title lang="he">הסינה פרקר - האחות הגדולה</title>
+    <desc lang="he">מתח. כשאחיה של הסינה פונה לחיים של פשע, היא זו שנאלצת לשאת בהשלכות של מעשיו. כשהוא בורח לדובאי, הסינה מחליטה שהיא לא תהיה יותר הקורבן. עם: שרהדה קאפור, סידהנט קאפור, בימוי: אפורווה לאקיה (הודו, 2017). ש.ח.(n)</desc>
   </programme>
-  <programme start="20261205021000 +0000" stop="20261205041000 +0000" channel="Bollywood Movies">
-    <title lang="he">Nh 10</title>
+  <programme start="20261205023000 +0000" stop="20261205045000 +0000" channel="Bollywood Movies">
+    <title lang="he">המכונה (2017)</title>
+    <desc lang="he">מתח. סיפורם של שני חובבי מרוצי מכוניות הנפגשים תחת נסיבות מסתוריות. עם: קיארה אדבני, מוסטפה בורמוואלה, בימוי: עבאס אליבהי בורמוולה (הודו, 2017). ש.ח.(n)</desc>
   </programme>
   <programme start="20261205045000 +0000" stop="20261205072000 +0000" channel="Bollywood Movies">
-    <title lang="he">Mom</title>
+    <title lang="he">אימא שלי (2017)</title>
+    <desc lang="he">סרט מתח. עולמה של מורה בתיכון מתהפך לאחר שבתה החורגת עוברת אונס קבוצתי. עם: סרידווי, בימוי: ראווי אודיאוור (הודו, 2017). ש.ח.(n)</desc>
   </programme>
   <programme start="20261205072000 +0000" stop="20261205094000 +0000" channel="Bollywood Movies">
-    <title lang="he">Rock On 2</title>
+    <title lang="he">יחי הרוק 2</title>
+    <desc lang="he">דרמה מוסיקלית. הלהקה ''מאג'יק'' מתאחדת ומצרפת אליה כישרונות חדשים. עם: פרחאן אקטהר, שרהדה קאפור, בימוי: שוז'את סאודאגאר (הודו, 2016). ש.ח.(n)</desc>
   </programme>
   <programme start="20261205094000 +0000" stop="20261205120000 +0000" channel="Bollywood Movies">
-    <title lang="he">Goodbye</title>
+    <title lang="he">שלום ולהתראות (2022)</title>
+    <desc lang="he">דרמה. בני משפחה מתכנסים תחת קורת גג אחת לתקופה של 13 יום לאחר שהאמא במשפחה הולכת לעולמה, ומתחילים להבין מהי חשיבותה של משפחה בחיים. עם: אמיטב בצ'אן, ראשמיקה מנדנה, בימוי: ויקאס בהל (הודו, 2022). ש.ח.(n)</desc>
   </programme>
   <programme start="20261205120000 +0000" stop="20261205141000 +0000" channel="Bollywood Movies">
-    <title lang="he">Shershaah</title>
+    <title lang="he">גיבור הגבול</title>
+    <desc lang="he">סיפורו של קצין הודי, גיבור של מלחמת קרגיל, שממחיש את האומץ, הנחישות והאהבה שהובילו אותו להצטיינות ולנצחונות משמעותיים בשדה הקרב. מבוסס על סיפור אמיתי. עם:סידהארט מלהוטרה, בימוי:וישנוורדהאן (הודו 2021) ש.ח.(n)</desc>
   </programme>
   <programme start="20261205141000 +0000" stop="20261205163500 +0000" channel="Bollywood Movies">
-    <title lang="he">Satyaprem Ki Katha</title>
+    <title lang="he">סיפור על אהבה אמיתית</title>
+    <desc lang="he">דרמה. בחור צעיר מתאהב בבחורה יפה, שאיבדה אמון באהבה לאחר פרידה. כשהוא מתבקש להתחתן איתה, הוא מנסה לגרום לה להאמין שוב באהבה. עם: קרטיק אריאן, קיארה אדבאני, בימוי: סאמיר סאנג'י וידוואנס (הודו, 2023). ש.ח.(n)</desc>
   </programme>
   <programme start="20261205163500 +0000" stop="20261205190000 +0000" channel="Bollywood Movies">
-    <title lang="he">Ram Setu</title>
+    <title lang="he">גשר מעל הים</title>
+    <desc lang="he">אקשן. ארכיאולוג אתאיסט יוצא למשימה להוכיח שגשר ראם בן זמננו הוא גשר ראם המיתולוגי, לפני שכוחות רעים יהרסו אותו. עם: אקשאי קומאר, ג'קלין פרננדז, בימוי: אבהישק שרמה (הודו, 2022). ש.ח.(n)</desc>
   </programme>
   <programme start="20261205190000 +0000" stop="20261205213500 +0000" channel="Bollywood Movies">
-    <title lang="he">Salaam Namaste</title>
+    <title lang="he">סאלאם נמסטה - חדש בערוץ!</title>
+    <desc lang="he">קומדיה רומנטית. שני צעירים הודים עצמאיים החיים באוסטרליה מתאהבים ונאלצים להתמודד עם המציאות המורכבת של מערכות יחסים מודרניות. עם: סאיף עלי חאן, פריטי זינטה, בימוי: סידהרט אנאנד (הודו, 2005). ש.ח.(n)</desc>
   </programme>
   <programme start="20261205213500 +0000" stop="20261205235500 +0000" channel="Bollywood Movies">
-    <title lang="he">Selfiee</title>
+    <title lang="he">סלפי (2023)</title>
+    <desc lang="he">דרמה קומית. כוכב קולנוע מפורסם מסתבך עם מעריץ נלהב שלו - פקיד במשרד התחבורה, בעקבות אי הבנה סביב רישיון נהיגה. עם: אקשאי קומאר, אימראן האשמי, בימוי: ראג' מהטה (הודו, 2023). ש.ח.(n)</desc>
   </programme>
-  <programme start="20261206021500 +0000" stop="20261206041000 +0000" channel="Bollywood Movies">
-    <title lang="he">Youngistaan</title>
+  <programme start="20261205235500 +0000" stop="20261206021000 +0000" channel="Bollywood Movies">
+    <title lang="he">בדלפור</title>
+    <desc lang="he">אקשן. אשתו של רגהו ובנו נקלעים לשוד בנק, נחטפים ונהרגים. רגהו יוצא למסע נקמה. עם: וארון דוואן, הומה קורשי, בימוי: סריראם ראגוואן (הודו, 2015). ש.ח.(n)</desc>
+  </programme>
+  <programme start="20261206021000 +0000" stop="20261206041000 +0000" channel="Bollywood Movies">
+    <title lang="he">נסיעה משובשת</title>
+    <desc lang="he">דרמת מתח. נסיעתו של זוג צעיר בכביש משתבשת לאחר מפגש עם קבוצת פושעים אלימים. עם: אנושקה שארמה, ראבי בניוואל, בימוי: נאוודיפ סינג (הודו, 2015). ש.ח.(n)</desc>
   </programme>
   <programme start="20261206041000 +0000" stop="20261206061000 +0000" channel="Bollywood Movies">
-    <title lang="he">Future To Bright Hai Ji</title>
+    <title lang="he">עתיד מזהיר (2012)</title>
+    <desc lang="he">דרמה. זוג בעיירה קטנה חולם להצליח בעיר מומבאי. אסטרולוג מנבא להם כי משהו גדול הולך לקרות. האם העתיד ידוע מראש? עם: סונאל סהגל, אמיר באשיר, בימוי: סנג'יי אמאר (הודו, 2012). ש.ח.(n)</desc>
   </programme>
   <programme start="20261206061000 +0000" stop="20261206082000 +0000" channel="Bollywood Movies">
-    <title lang="he">Tanu Weds Manu Returns</title>
+    <title lang="he">טאנו מתחתנת עם מאנו 2</title>
+    <desc lang="he">דרמה קומית. נישואיהם של טאנו ומאנו מתפרקים לאחר 4 שנים. מאנו פוגש את קוסום, סטודנטית הדומה לטאנו, והשניים מחליטים להתחתן. עם: קאנגאנה ראנהוט, ר. מדווהין, בימוי: אנאנד ראי (הודו, 2015). ש.ח.(n)</desc>
   </programme>
   <programme start="20261206082000 +0000" stop="20261206103500 +0000" channel="Bollywood Movies">
-    <title lang="he">Bezubaan Ishq</title>
+    <title lang="he">אהבה אילמת (2015)</title>
+    <desc lang="he">דרמה. סיפור אהבה והקרבה בין 3 צעירים המגיעים מתרבויות שונות ומאפיינים שונים בחייהם האישיים. עם: סנהא אולל, נישאנט מלקני, בימוי: ג'שוואנט גנגני (הודו, 2015). ש.ח.(n)</desc>
   </programme>
   <programme start="20261206103500 +0000" stop="20261206130000 +0000" channel="Bollywood Movies">
-    <title lang="he">Dabangg 3</title>
+    <title lang="he">ללא מורא 3</title>
+    <desc lang="he">פעולה. השוטר צ'ולבול פאנדיי מנהל חיי משפחה רגועים כשאויב מהעבר מחליט לחזור לחייו. עם: סלמאן חאן, סונאקשי סינהא, בימוי: פרבהו דבה (הודו, 2019). ש.ח.(n)</desc>
   </programme>
   <programme start="20261206130000 +0000" stop="20261206150000 +0000" channel="Bollywood Movies">
-    <title lang="he">Jawaani Jaaneman</title>
+    <title lang="he">הנעורים (2020)</title>
+    <desc lang="he">קומדיה. רווק נצחי בן 40 מגלה שיש לו בת בגיל 21. עם: סאיף עלי חאן, טאבו, בימוי: ניטין קאקר (הודו, 2020). ש.ח.(n)</desc>
   </programme>
   <programme start="20261206150000 +0000" stop="20261206170000 +0000" channel="Bollywood Movies">
-    <title lang="he">Khaali Peeli</title>
+    <title lang="he">מונית הכסף</title>
+    <desc lang="he">דרמה קומית. צעירה יפה ונהג מונית צעיר מוצאים את עצמם במנוסה מטורפת בגלל שק כסף שנגנב. עם: אישאן חאטר, אננייה פאנדי, בימוי: מקבול חאן (הודו, 2020). ש.ח.(n)</desc>
   </programme>
   <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="Bollywood Movies">
-    <title lang="he">Sharmaji Ki Lag Gayi</title>
+    <title lang="he">הצרות של מר שארמה - חדש בערוץ!</title>
+    <desc lang="he">קומדיה. חייו של בעל טור בעיתון מקבלים תפנית בלתי צפויה, לאחר שאי הבנה משעשעת מציתה גל של רכילות ומהומה בשכונה שבה הוא מתגורר. עם: מוגדהא גודסה, בריג'נדרה קאלה, בימוי: מאנוג' שארמה (הודו, 2019). ש.ח.(n)</desc>
   </programme>
   <programme start="20261206190000 +0000" stop="20261206211000 +0000" channel="Bollywood Movies">
-    <title lang="he">De Dhakka 2</title>
+    <title lang="he">תנו דחיפה 2 - חדש בערוץ!</title>
+    <desc lang="he">קומדיה. משפחת ג'אדהב יוצאת למסע ללונדון, שם שורה של הרפתקאות משעשעות ואתגרים משפחתיים מעמידה את היחסים ביניהם במבחן. עם: מקראנד אנאספורה, מדהא מנג'רקאר, בימוי: מאהש מנג'רקאר, סודש מנג'רקאר (הודו 2022).(n)</desc>
   </programme>
   <programme start="20261206211000 +0000" stop="20261206234000 +0000" channel="Bollywood Movies">
-    <title lang="he">Vedaa</title>
+    <title lang="he">ודה</title>
+    <desc lang="he">פעולה. צעירה המתמודדת עם אפליה וחוסר צדק מתאמנת באגרוף בעזרתו של חונך לשעבר ונלחמת על ההזדמנות להפוך לשינוי אמיתי בחיי משפחתה ובקהילה שלה. עם: ג'ון אברהם, שרווארי. בימוי: ניקהיל אדוואני (הודו, 2024). ש.ח.(n)</desc>
   </programme>
-  <programme start="20261207002500 +0000" stop="20261207022500 +0000" channel="Bollywood Movies">
-    <title lang="he">Darr at the Mall</title>
+  <programme start="20261206234000 +0000" stop="20261207021500 +0000" channel="Bollywood Movies">
+    <title lang="he">אג'אי</title>
+    <desc lang="he">אקשן. אג'אי מתגורר עם משפחתו בכפר הנשלט על ידי אחים בריונים. לאחר שאג'אי מציל את האחיינית שלהם מטביעה הוא מתאהב בה, אך היא מגיבה אחרת. עם: סאני דאול, קרישמה קאפור, בימוי: סוניל דארשן (הודו, 1996). ש.ח.(n)</desc>
   </programme>
-  <programme start="20261207022500 +0000" stop="20261207042500 +0000" channel="Bollywood Movies">
-    <title lang="he">Ek Rishtaa: The Bond of Love</title>
+  <programme start="20261207021500 +0000" stop="20261207042500 +0000" channel="Bollywood Movies">
+    <title lang="he">מדינת הצעירים</title>
+    <desc lang="he">דרמה. אבהימאניו גר ביפן עד שאביו הפוליטיקאי נפטר. הוא נקרא בחזרה להודו כדי להחליף את אביו בפוליטיקה. עם: ג'קי בהאגנאני, פארוק שייח', בימוי: סייד אהמד אפזאל (הודו, 2014). ש.ח.(n)</desc>
   </programme>
   <programme start="20261207042500 +0000" stop="20261207062500 +0000" channel="Bollywood Movies">
-    <title lang="he">Piku</title>
+    <title lang="he">פיקו</title>
+    <desc lang="he">דרמה קומית. נסיעה לקולקטה מקרבת בין פיקו הארכיטקטית ובין אביה המזדקן. עם: אמיטב בצ'אן, דיפיקה פדוקון, בימוי: שוג'יט סירקאר (הודו, 2015). ש.ח.(n)</desc>
   </programme>
   <programme start="20261207062500 +0000" stop="20261207083000 +0000" channel="Bollywood Movies">
-    <title lang="he">Nautanki Saala!</title>
+    <title lang="he">שחקן שכמותך!</title>
+    <desc lang="he">קומדיה. חייו של שחקן משתנים באופן דרמטי כאשר הוא מציל אדם זר מנסיון התאבדות. עם: איושמאן קוראנה, קונאל רוי קאפור, בימוי: רוהאן סיפי (הודו, 2013). ש.ח.(n)</desc>
   </programme>
   <programme start="20261207083000 +0000" stop="20261207104000 +0000" channel="Bollywood Movies">
-    <title lang="he">Bhaiaji Superhit</title>
+    <title lang="he">אחינו הלהיט</title>
+    <desc lang="he">דרמה קומית. ברנש קשוח ונואש מנסה לזכות באשתו בחזרה על ידי יצירת סרט על סיפור האהבה שלהם. עם: סאני דאול, אמישה פאטל, בימוי: נירגג' פאטק (הודו, 2018). ש.ח.(n)</desc>
   </programme>
   <programme start="20261207104000 +0000" stop="20261207131500 +0000" channel="Bollywood Movies">
-    <title lang="he">Simmba</title>
+    <title lang="he">סימבה (2018)</title>
+    <desc lang="he">פעולה. סימבה הוא שוטר מושחת שנהנה מהחיים הטובים. אירוע משנה חיים גורם לו לשנות את מסלול חייו ולהפוך להיות ישר. עם: ראנוויר סינג, שרה עלי חאן, בימוי: רוהיט שטי (הודו, 2018). ש.ח.(n)</desc>
   </programme>
   <programme start="20261207131500 +0000" stop="20261207161000 +0000" channel="Bollywood Movies">
-    <title lang="he">Sooryavansham</title>
+    <title lang="he">שושלת השמש</title>
+    <desc lang="he">דרמה. בן למשפחה מכובדת נאלץ לעזוב את ביתו לאחר שאביו מתנגד לנישואיו. הוא מתחיל חיים חדשים עם אשתו, ומנסה לזכות מחדש באהבתו ובהכרתו של אביו. עם: אמיטב בצ'אן, סונדרייה, בימוי: סאטיאנריאנה (הודו, 1999). ש.ח.(n)</desc>
   </programme>
   <programme start="20261207161000 +0000" stop="20261207190000 +0000" channel="Bollywood Movies">
-    <title lang="he">Gadar 2</title>
+    <title lang="he">המאבק 2</title>
+    <desc lang="he">אקשן. ב-1971 ג'יטה מתגנב לפקיסטן כדי למצוא את אביו, אך מגלה שהוא מעולם לא הגיע לפקיסטן. כשג'יטה נחשד כמרגל הודי, אביו שב לפקיסטן כדי לחלצו. עם: סאני דאול, אמישה פאטל, בימוי: אניל שארמה (הודו, 2023). ש.ח.(n)</desc>
   </programme>
   <programme start="20261207190000 +0000" stop="20261207215000 +0000" channel="Bollywood Movies">
-    <title lang="he">Kyaa Kool Hain Hum</title>
+    <title lang="he">גנובים שכמונו</title>
+    <desc lang="he">קומדיה. מעצב אופנה מנהל רומן עם החברה של הבוס וחברו מתאהב בבחורה יפהפייה. הם אינם יודעים כי הבחורה הראשונה היא גבר ושהשניה היא שוטרת. עם: טושאר קאפור, ריטש דשמוק, בימוי: סנגיט סיוון (הודו, 2005). ש.ח.(n)</desc>
   </programme>
-  <programme start="20261207215000 +0000" stop="20261208000000 +0000" channel="Bollywood Movies">
-    <title lang="he">Ved</title>
+  <programme start="20261207215000 +0000" stop="20261208002500 +0000" channel="Bollywood Movies">
+    <title lang="he">אהבה מטורפת (2022)</title>
+    <desc lang="he">דרמה. כוכב קריקט לשעבר שוקע באלכוהול ובכאב בעקבות אובדן. כשהשכנה הוותיקה שלו מגיעה לעזור, היא פועלת להציל אותו ולהעניק לו תקווה חדשה.\r עם: ריטיש דשמוק, ג'ניליאה דשמוק, בימוי: ריטיש דשמוק (הודו, 2022). ש.ח.(n)</desc>
   </programme>
-  <programme start="20261208000000 +0000" stop="20261208022000 +0000" channel="Bollywood Movies">
-    <title lang="he">Karthik Calling Karthik</title>
+  <programme start="20261208002500 +0000" stop="20261208022500 +0000" channel="Bollywood Movies">
+    <title lang="he">אימה בקניון (2014)</title>
+    <desc lang="he">אימה. במהלך מסיבת הפתיחה של הקניון הגדול באסיה, השומר של הקניון נאבק בכוחות על טבעיים. עם: ג'ימי שרגיל, נושארת בארוצ'ה, בימוי: פאוואן קריפאלני (הודו, 2014). ש.ח.(n)</desc>
   </programme>
-  <programme start="20261208022000 +0000" stop="20261208050500 +0000" channel="Bollywood Movies">
-    <title lang="he">Baby</title>
+  <programme start="20261208022500 +0000" stop="20261208051500 +0000" channel="Bollywood Movies">
+    <title lang="he">קשר משפחתי (2001)</title>
+    <desc lang="he">דרמה. ויג'אי הוא תעשיין בכיר בעל משפחה מאושרת, אך הוא ומשפחתו מרומים ע''י החתן שלהם, הגורם לפילוג בין בני המשפחה. עם: אמיטב בצ'אן, קריסמה קאפור, בימוי: סוניל דרשן (הודו 2001). ש.ח.(n)</desc>
   </programme>
   <programme start="20261208051500 +0000" stop="20261208071500 +0000" channel="Bollywood Movies">
-    <title lang="he">Kya Love Story Hai</title>
+    <title lang="he">איזה סיפור של אהבה</title>
+    <desc lang="he">דרמה רומנטית. לקאג'ל יש תכנית לחפש גבר שיתאים לכל דרישותיה, ושיהיה מוצלח בזכות עצמו ללא חסד. האם תצליח למצוא אותו? עם: טושאר קאפור, איישה ג'ולקה, בימוי: לאבלי סינג (הודו, 2007). ש.ח.(n)</desc>
   </programme>
   <programme start="20261208071500 +0000" stop="20261208085500 +0000" channel="Bollywood Movies">
-    <title lang="he">Dolly Ki Doli</title>
+    <title lang="he">האפיריון של דולי</title>
+    <desc lang="he">קומדיה. דולי היפהפיה מתחתנת עם גברים תמימים ובליל החתונה בורחת עם הכסף שלהם. מה יעלה בגורלם של החתנים הממורמרים? עם: סונאם קאפור, ראג' קומאר, בימוי: אבישק דוגרה (הודו, 2015). ש.ח.(n)</desc>
   </programme>
   <programme start="20261208085500 +0000" stop="20261208113000 +0000" channel="Bollywood Movies">
-    <title lang="he">Kya Kehna</title>
+    <title lang="he">ימים של נעורים</title>
+    <desc lang="he">דרמה. פרייה, בחורה מודרנית ותלמידת מכללה, מחוזרת ע''י שני צעירים. האחד, בעל תפיסות עולם מתקדמות וקל דעת. השני, הודי טיפוסי, מיושן אך חם לב. עם: פריטי זינטה, סאיף עלי חאן. בימוי: קונדן שאה (הודו, 2000). ש.ח.(n)</desc>
   </programme>
   <programme start="20261208113000 +0000" stop="20261208135500 +0000" channel="Bollywood Movies">
-    <title lang="he">Maine Pyaar Kyun Kiya</title>
+    <title lang="he">כלה בהשכרה</title>
+    <desc lang="he">קומדיה רומנטית. רופא צעיר הנוהג ''להתחיל'' עם המטופלות שלו ולסיים את הקשר בתירוץ שהוא נשוי, מתאהב באחת מהן ומסתבך בשקרים. עם: סלמן חאן, קתרינה קייף, בימוי: דייוויד דהאוואן (הודו, 2005). ש.ח.(n)</desc>
   </programme>
   <programme start="20261208135500 +0000" stop="20261208162500 +0000" channel="Bollywood Movies">
-    <title lang="he">Golmaal Again</title>
+    <title lang="he">שיגעון של חברים 4</title>
+    <desc lang="he">קומדיה. חמישה גברים חוזרים לבית היתומים שבו גדלו כדי להשתתף בהלוויה של המנטור שלהם. הם נתקלים ברוחה של חברת ילדותם, ומגלים את האמת על בית היתומים. עם: אג'אי דבגאן, טאבו, בימוי: רוהיט שטי (הודו, 2017). ש.ח.(n)</desc>
   </programme>
   <programme start="20261208162500 +0000" stop="20261208190000 +0000" channel="Bollywood Movies">
-    <title lang="he">Ta Ra Rum Pum</title>
+    <title lang="he">מרוץ החיים</title>
+    <desc lang="he">דרמת ספורט. נהג מרוצים מצליח מאבד הכול בעקבות תאונה, ונאלץ לבנות את חייו מחדש בתמיכת משפחתו. עם: סאיף עלי חאן, ראני מוקרג'י, בימוי: סידהרט אנאנד (הודו, 2007). ש.ח.(n)</desc>
   </programme>
   <programme start="20261208190000 +0000" stop="20261208215000 +0000" channel="Bollywood Movies">
-    <title lang="he">War 2</title>
+    <title lang="he">מלחמה 2</title>
+    <desc lang="he">פעולה. סוכן חשאי מבוקש הופך למטרה של המדינה, ולוחם עילית נשלח לעצור אותו. המרדף ביניהם מתפתח לעימות מסוכן. עם: ריטיק רושאן, ג'וניור אן. טי. אר, בימוי: איאן מוקרג'י (הודו, 2025). ש.ח.(n)</desc>
   </programme>
-  <programme start="20261208215000 +0000" stop="20261208232000 +0000" channel="Bollywood Movies">
-    <title lang="he">Ek Villain Returns</title>
+  <programme start="20261208215000 +0000" stop="20261209000000 +0000" channel="Bollywood Movies">
+    <title lang="he">הנבל חוזר</title>
+    <desc lang="he">מתח. חוסר הבנה גורמת לחטיפתה של זמרת. בן זוגה של הזמרת יוצא להציל אותה. עם: ארג'ון קאפור, דישה פאטני, בימוי: מוהיט סורי (הודו, 2022). ש.ח.(n)</desc>
   </programme>
-  <programme start="20261208232000 +0000" stop="20261209012500 +0000" channel="Bollywood Movies">
-    <title lang="he">8 X 10 Tasveer</title>
+  <programme start="20261209000000 +0000" stop="20261209022000 +0000" channel="Bollywood Movies">
+    <title lang="he">שיחת פנים</title>
+    <desc lang="he">מותחן פסיכולוגי. קארטיק הוא צעיר מופנם וביישן שעבר התעללות מצד אחיו. בבגרותם, הוא מוצא עצמו מואשם במות האח בעת טיול משותף. עם: פרחאן אקטהר, דיפיקה פדוקון, בימוי: ויג'אי לאלוואני (הודו, 2010). ש.ח.(n)</desc>
   </programme>
-  <programme start="20261209012500 +0000" stop="20261209030500 +0000" channel="Bollywood Movies">
-    <title lang="he">Identity Card</title>
-  </programme>
-  <programme start="20261209030500 +0000" stop="20261209050500 +0000" channel="Bollywood Movies">
-    <title lang="he">Akaash Vani</title>
+  <programme start="20261209022000 +0000" stop="20261209050500 +0000" channel="Bollywood Movies">
+    <title lang="he">המשימה: בייבי</title>
+    <desc lang="he">אקשן. יחידת מודיעין הודית שומעת על מזימת פיגוע המוני. המשימה שלהם היא לעקוב אחר הזרועות הבינלאומיות של המחבלים ולמנוע פיגוע בלב הודו. עם: אקשיי קומר, דני דנזונגפה, בימוי: ניראג' פאנדיי (הודו, 2015). ש.ח.(n)</desc>
   </programme>
   <programme start="20261209050500 +0000" stop="20261209070500 +0000" channel="Bollywood Movies">
-    <title lang="he">Rafoochakkar</title>
+    <title lang="he">הבריחה הגדולה מן החופה</title>
+    <desc lang="he">ילדים עשירים ומפונקים שבילויים הם מהות חייהם, בורחים לאחר שהוריהם מאלצים אותם להינשא. הם פותחים במסע משעשע ומפתיע הרחק מן החיים המסודרים. עם: אסלם חאן, שקטי קאפור, בימוי: טארון קומאר (הודו, 2008). ש.ח.(n)</desc>
   </programme>
   <programme start="20261209070500 +0000" stop="20261209093000 +0000" channel="Bollywood Movies">
-    <title lang="he">Koyelaanchal</title>
+    <title lang="he">חגורת פחם</title>
+    <desc lang="he">דרמה. ראש מאפיה לשעבר מאלץ את פשוטי העם והרשויות להכיר בו כשליט. הדברים משתנים כאשר לאזור מגיע עובד מדינה הגון. עם: וינוד קהאנה, סוניל שטי, בימוי: אשו טריקהא (הודו, 2014). ש.ח.(n)</desc>
   </programme>
   <programme start="20261209093000 +0000" stop="20261209113000 +0000" channel="Bollywood Movies">
-    <title lang="he">Hate Story 4</title>
+    <title lang="he">הנקמה על אהבה 4</title>
+    <desc lang="he">מתח. אריאן וראג'ביר הם בנים של טייקון הודי. מפגש עם דוגמנית מוביל אותם למשולש אהבה מסוכן. עם: אורוושי ראוטלה, ויוואן בהאטנה, בימוי: וישאל פאנדיה (הודו, 2018). ש.ח.(n)</desc>
   </programme>
   <programme start="20261209113000 +0000" stop="20261209132000 +0000" channel="Bollywood Movies">
-    <title lang="he">Jai Mummy Di</title>
+    <title lang="he">ילד של אמא (2020)</title>
+    <desc lang="he">קומדיה. זוג מאוהב שרוצה להתחתן עובר ניסיונות ותהפוכות בגלל איבה ותחרות בין אמהותיהם. עם: פונאם דילון, סופריה פאטק, בימוי: נבג'וט גולאטי (הודו, 2020). ש.ח.(n)</desc>
   </programme>
   <programme start="20261209132000 +0000" stop="20261209155000 +0000" channel="Bollywood Movies">
-    <title lang="he">Baaghi 4</title>
+    <title lang="he">מרדן 4</title>
+    <desc lang="he">אקשן. לוחם לשעבר בצי שורד תאונת רכבת קטלנית ויוצא למסע מסוכן לאיתור אהובתו האבודה, בעוד מציאות וחלום מתערבבים והאמת מאיימת לחשוף צדדים אפלים של חייו. עם: טייגר שרוף, בימוי: א. הרשה (הודו, 2025). ש.ח.(n)</desc>
   </programme>
   <programme start="20261209155000 +0000" stop="20261209190000 +0000" channel="Bollywood Movies">
-    <title lang="he">Veer-Zaara</title>
+    <title lang="he">ויר-זארה</title>
+    <desc lang="he">דרמה רומנטית. ויר, טייס הודי, וזארה, אישה פקיסטנית, נפגשים באקראי ונאלצים להיאבק על אהבתם למרות הפרידה, הגבולות והמחסומים שמפרידים ביניהם. עם: שארוק חאן, פריטי זינטה, בימוי: יאש צ'ופרה (הודו, 2004). ש.ח.(n)</desc>
   </programme>
   <programme start="20261209190000 +0000" stop="20261209210000 +0000" channel="Bollywood Movies">
-    <title lang="he">Kanjoos Makhichoos</title>
+    <title lang="he">קמצן חסר תקנה - חדש בערוץ!</title>
+    <desc lang="he">דרמה קומית. אובססיית החיסכון של אדם קמצן מובילה לתוצאות קומיות ורגשיות בלתי צפויות כאשר טרגדיה פוקדת את חייו. עם: קונאל חמו, שווטה טריפתי שרמה, בימוי: ויפול מהטה (הודו, 2023). ש.ח.(n)</desc>
   </programme>
   <programme start="20261209210000 +0000" stop="20261209232000 +0000" channel="Bollywood Movies">
-    <title lang="he">Bhool Bhulaiyaa 2</title>
+    <title lang="he">עבר שכוח 2</title>
+    <desc lang="he">קומדיה. פגישה מקרית בין ריט ורוהאן מובילה אותם לאחוזה נטושה והגורל מוביל אותם לפתיחת סוד ישן. עם: קארטיק ארייאן, קיארה אדבני, בימוי: אניס באזמי (הודו, 2022). ש.ח.(n)</desc>
+  </programme>
+  <programme start="20261209232000 +0000" stop="20261210012500 +0000" channel="Bollywood Movies">
+    <title lang="he">חיים בתמונה</title>
+    <desc lang="he">דרמה. לג'אי, איש עסקים קנדי ממוצא הודי, יש תכונה נדירה: הוא מסוגל לחוש את המתרחש בחיי אדם שבתמונתו הוא צופה, ובכך להגיע למצבים מסכני חיים. עם: אקשיי קומר, איישה טאקיה, בימוי: נגש קוקנור (הודו, 2009). ש.ח.(n)</desc>
+  </programme>
+  <programme start="20261210012500 +0000" stop="20261210030500 +0000" channel="Bollywood Movies">
+    <title lang="he">תעודה מזהה</title>
+    <desc lang="he">דרמה. סיפורה של קשמיר מנקודת מבטם של שלושה אנשים שנעצרים על ידי כוחות הצבא המיוחדים בחשד לפעילות טרור. עם: טיה בג'פאי, בריג'נדרה קלה, בימוי: רהט קאמזי (הודו, 2014). ש.ח.(n)</desc>
+  </programme>
+  <programme start="20261210030500 +0000" stop="20261210052500 +0000" channel="Bollywood Movies">
+    <title lang="he">קול שמיים</title>
+    <desc lang="he">דרמה. אקאש מתאהב בוואני והזוג מחליט להתחתן במהרה. הדברים מסתבכים כאשר אחותה של ואני בורחת עם גבר אחר ביום חתונתה. עם: קרטיק טיבארי, נושארת בארוצ'ה, בימוי: לאב ראנג'ן (הודו, 2013). ש.ח.(n)</desc>
+  </programme>
+  <programme start="20261210052500 +0000" stop="20261210072500 +0000" channel="Bollywood Movies">
+    <title lang="he">מרי קום</title>
+    <desc lang="he">דרמה. סיפור החיים של המתאגרפת ההודית מרי קום, שעברה קשיים רבים, לפני שהעזה להגשים את חלומה האולטימטיבי.עם: פריאנקה צ'ופרה, סוניל טאפה, בימוי: אומנג קומר (הודו, 2014). ש.ח.(n)</desc>
+  </programme>
+  <programme start="20261210072500 +0000" stop="20261210095500 +0000" channel="Bollywood Movies">
+    <title lang="he">קטיפת בומביי</title>
+    <desc lang="he">דרמה. חלומו של ג'וני הוא להפוך לאיש חשוב ולהיות עם רוזי הזמרת. כשהוא פוגש איש עסקים חשוב, הוא חושב שהוא בדרך לכך, אך חמדנותו פוגעת בו. עם: רנביר קאפור, אנושקה שארמה, בימוי: אנוראג קשיאפ (הודו, 2015). ש.ח.(n)</desc>
+  </programme>
+  <programme start="20261210095500 +0000" stop="20261210122500 +0000" channel="Bollywood Movies">
+    <title lang="he">קשר לב</title>
+    <desc lang="he">דרמה. ג'יי, מולטי מיליונר, מתאהב באישה המאוהבת באחר. בתאונה בו ג'יי מעורב, נהרג בעלה והיא נפצעת ומאבדת את זיכרונה. האם על ג'יי לספר את האמת. עם: איישווארה ראי, בימוי: נארש מלהורטה (הודו, 2003). ש.ח.(n)</desc>
+  </programme>
+  <programme start="20261210122500 +0000" stop="20261210143000 +0000" channel="Bollywood Movies">
+    <title lang="he">המתקפה על גאזי</title>
+    <desc lang="he">אקשן. בשנת 1971, צוללת ימית הודית מיירטת צוללת פקיסטנית, במהלך מעקב שגרתי ומסכלת את משימתה להשמיד נושאת מטוסים הודית. עם: ראנה דגובאטי, טאפסי פאני, בימוי: סנקלפ רדי (הודו, 2017). ש.ח.(n)</desc>
+  </programme>
+  <programme start="20261210143000 +0000" stop="20261210165000 +0000" channel="Bollywood Movies">
+    <title lang="he">שלוש פנים (2016)</title>
+    <desc lang="he">מתח. ג'ון ביסוואס נעזר בכומר ובשוטרת כדי למצוא את האנשים שחטפו את נכדתו. עם: אמיטב בצ'אן, נוואזודין סידיקי, בימוי: ריבהו דסגופטה (הודו, 2016). ש.ח.(n)</desc>
+  </programme>
+  <programme start="20261210165000 +0000" stop="20261210190000 +0000" channel="Bollywood Movies">
+    <title lang="he">תנו דחיפה 2 - חדש בערוץ!</title>
+    <desc lang="he">קומדיה. משפחת ג'אדהב יוצאת למסע ללונדון, שם שורה של הרפתקאות משעשעות ואתגרים משפחתיים מעמידה את היחסים ביניהם במבחן. עם: מקראנד אנאספורה, מדהא מנג'רקאר, בימוי: מאהש מנג'רקאר, סודש מנג'רקאר (הודו 2022) ש.ח.(n)</desc>
+  </programme>
+  <programme start="20261210190000 +0000" stop="20261210212000 +0000" channel="Bollywood Movies">
+    <title lang="he">מתכנני חתונות - חדש בערוץ!</title>
+    <desc lang="he">קומדיה. צעירה וצעיר מדלהי מקימים עסק לארגון חתונות. ככל שהעסק מצליח והשותפות ביניהם מתהדקת, רגשות רומנטיים בלתי צפויים מסבכים הכל. עם: ראנוויר סינג, אנושקה שארמה, בימוי: מניש שארמה (הודו, 2010).(n)</desc>
+  </programme>
+  <programme start="20261210212000 +0000" stop="20261210234500 +0000" channel="Bollywood Movies">
+    <title lang="he">מניקרניקה: מלכת ג'האנסי</title>
+    <desc lang="he">פעולה. סיפורה של ראני לקשמי באי, מלכת ג'האנסי האמיצה, שהובילה את המרד נגד השלטון הבריטי במהלך המרד ההודי של 1857. עם: קאנגנה ראנאווט, אנקיטה לוקאנדה, בימוי: קאנגנה ראנאווט, קריש ג'גארלמודי (הודו 2019) ש.ח.(n)</desc>
   </programme>
 </tv>
