@@ -5,36 +5,6 @@
     <icon src="https://www.yes.co.il/media/bsoc4ace/bollywood_movies.png" />
     <url>http://www.yes.co.il</url>
   </channel>
-  <programme start="20261207022500 +0000" stop="20261207042500 +0000" channel="Bollywood Movies">
-    <title lang="he">Ek Rishtaa: The Bond of Love</title>
-  </programme>
-  <programme start="20261207042500 +0000" stop="20261207062500 +0000" channel="Bollywood Movies">
-    <title lang="he">Piku</title>
-  </programme>
-  <programme start="20261207062500 +0000" stop="20261207083000 +0000" channel="Bollywood Movies">
-    <title lang="he">Nautanki Saala!</title>
-  </programme>
-  <programme start="20261207083000 +0000" stop="20261207104000 +0000" channel="Bollywood Movies">
-    <title lang="he">Bhaiaji Superhit</title>
-  </programme>
-  <programme start="20261207104000 +0000" stop="20261207131500 +0000" channel="Bollywood Movies">
-    <title lang="he">Simmba</title>
-  </programme>
-  <programme start="20261207131500 +0000" stop="20261207161000 +0000" channel="Bollywood Movies">
-    <title lang="he">Sooryavansham</title>
-  </programme>
-  <programme start="20261207161000 +0000" stop="20261207190000 +0000" channel="Bollywood Movies">
-    <title lang="he">Gadar 2</title>
-  </programme>
-  <programme start="20261207190000 +0000" stop="20261207215000 +0000" channel="Bollywood Movies">
-    <title lang="he">Kyaa Kool Hain Hum</title>
-  </programme>
-  <programme start="20261207215000 +0000" stop="20261208000000 +0000" channel="Bollywood Movies">
-    <title lang="he">Ved</title>
-  </programme>
-  <programme start="20261208000000 +0000" stop="20261208022000 +0000" channel="Bollywood Movies">
-    <title lang="he">Karthik Calling Karthik</title>
-  </programme>
   <programme start="20261208022000 +0000" stop="20261208050500 +0000" channel="Bollywood Movies">
     <title lang="he">Baby</title>
   </programme>
@@ -211,5 +181,35 @@
   </programme>
   <programme start="20261213212500 +0000" stop="20261213232500 +0000" channel="Bollywood Movies">
     <title lang="he">Bad Boy</title>
+  </programme>
+  <programme start="20261214011000 +0000" stop="20261214025500 +0000" channel="Bollywood Movies">
+    <title lang="he">102 Not Out</title>
+  </programme>
+  <programme start="20261214025500 +0000" stop="20261214050500 +0000" channel="Bollywood Movies">
+    <title lang="he">Paltan</title>
+  </programme>
+  <programme start="20261214050500 +0000" stop="20261214080500 +0000" channel="Bollywood Movies">
+    <title lang="he">Vishwatma</title>
+  </programme>
+  <programme start="20261214080500 +0000" stop="20261214100500 +0000" channel="Bollywood Movies">
+    <title lang="he">Judgementall Hai Kya</title>
+  </programme>
+  <programme start="20261214100500 +0000" stop="20261214121000 +0000" channel="Bollywood Movies">
+    <title lang="he">Wajah Tum Ho</title>
+  </programme>
+  <programme start="20261214121000 +0000" stop="20261214141500 +0000" channel="Bollywood Movies">
+    <title lang="he">All Is Well</title>
+  </programme>
+  <programme start="20261214141500 +0000" stop="20261214164000 +0000" channel="Bollywood Movies">
+    <title lang="he">Yamla Pagla Deewana: Phir Se</title>
+  </programme>
+  <programme start="20261214164000 +0000" stop="20261214190000 +0000" channel="Bollywood Movies">
+    <title lang="he">Kaabil</title>
+  </programme>
+  <programme start="20261214190000 +0000" stop="20261214210500 +0000" channel="Bollywood Movies">
+    <title lang="he">A Thursday</title>
+  </programme>
+  <programme start="20261214210500 +0000" stop="20261214225500 +0000" channel="Bollywood Movies">
+    <title lang="he">Gunjan Saxena: The Kargil Girl</title>
   </programme>
 </tv>
