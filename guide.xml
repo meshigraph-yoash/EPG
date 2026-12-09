@@ -5,39 +5,6 @@
     <icon src="https://www.yes.co.il/media/bsoc4ace/bollywood_movies.png" />
     <url>http://www.yes.co.il</url>
   </channel>
-  <programme start="20261208022000 +0000" stop="20261208050500 +0000" channel="Bollywood Movies">
-    <title lang="he">Baby</title>
-  </programme>
-  <programme start="20261208051500 +0000" stop="20261208071500 +0000" channel="Bollywood Movies">
-    <title lang="he">Kya Love Story Hai</title>
-  </programme>
-  <programme start="20261208071500 +0000" stop="20261208085500 +0000" channel="Bollywood Movies">
-    <title lang="he">Dolly Ki Doli</title>
-  </programme>
-  <programme start="20261208085500 +0000" stop="20261208113000 +0000" channel="Bollywood Movies">
-    <title lang="he">Kya Kehna</title>
-  </programme>
-  <programme start="20261208113000 +0000" stop="20261208135500 +0000" channel="Bollywood Movies">
-    <title lang="he">Maine Pyaar Kyun Kiya</title>
-  </programme>
-  <programme start="20261208135500 +0000" stop="20261208162500 +0000" channel="Bollywood Movies">
-    <title lang="he">Golmaal Again</title>
-  </programme>
-  <programme start="20261208162500 +0000" stop="20261208190000 +0000" channel="Bollywood Movies">
-    <title lang="he">Ta Ra Rum Pum</title>
-  </programme>
-  <programme start="20261208190000 +0000" stop="20261208215000 +0000" channel="Bollywood Movies">
-    <title lang="he">War 2</title>
-  </programme>
-  <programme start="20261208215000 +0000" stop="20261208232000 +0000" channel="Bollywood Movies">
-    <title lang="he">Ek Villain Returns</title>
-  </programme>
-  <programme start="20261208232000 +0000" stop="20261209012500 +0000" channel="Bollywood Movies">
-    <title lang="he">8 X 10 Tasveer</title>
-  </programme>
-  <programme start="20261209012500 +0000" stop="20261209030500 +0000" channel="Bollywood Movies">
-    <title lang="he">Identity Card</title>
-  </programme>
   <programme start="20261209030500 +0000" stop="20261209050500 +0000" channel="Bollywood Movies">
     <title lang="he">Akaash Vani</title>
   </programme>
@@ -211,5 +178,38 @@
   </programme>
   <programme start="20261214210500 +0000" stop="20261214225500 +0000" channel="Bollywood Movies">
     <title lang="he">Gunjan Saxena: The Kargil Girl</title>
+  </programme>
+  <programme start="20261214231500 +0000" stop="20261215010500 +0000" channel="Bollywood Movies">
+    <title lang="he">Arjun Patiala</title>
+  </programme>
+  <programme start="20261215010500 +0000" stop="20261215032000 +0000" channel="Bollywood Movies">
+    <title lang="he">Batla House</title>
+  </programme>
+  <programme start="20261215032000 +0000" stop="20261215053000 +0000" channel="Bollywood Movies">
+    <title lang="he">Bhoomi</title>
+  </programme>
+  <programme start="20261215053000 +0000" stop="20261215074000 +0000" channel="Bollywood Movies">
+    <title lang="he">Bhaiaji Superhit</title>
+  </programme>
+  <programme start="20261215074000 +0000" stop="20261215095500 +0000" channel="Bollywood Movies">
+    <title lang="he">Laila Majnu 2018</title>
+  </programme>
+  <programme start="20261215095500 +0000" stop="20261215121000 +0000" channel="Bollywood Movies">
+    <title lang="he">Bangistan</title>
+  </programme>
+  <programme start="20261215121000 +0000" stop="20261215145000 +0000" channel="Bollywood Movies">
+    <title lang="he">Kaho Naa... Pyaar Hai</title>
+  </programme>
+  <programme start="20261215145000 +0000" stop="20261215164000 +0000" channel="Bollywood Movies">
+    <title lang="he">Raksha Bandhan</title>
+  </programme>
+  <programme start="20261215164000 +0000" stop="20261215190000 +0000" channel="Bollywood Movies">
+    <title lang="he">Antim: The Final Truth</title>
+  </programme>
+  <programme start="20261215190000 +0000" stop="20261215210000 +0000" channel="Bollywood Movies">
+    <title lang="he">Good Luck Jerry</title>
+  </programme>
+  <programme start="20261215210000 +0000" stop="20261215231500 +0000" channel="Bollywood Movies">
+    <title lang="he">Satyameva Jayate</title>
   </programme>
 </tv>

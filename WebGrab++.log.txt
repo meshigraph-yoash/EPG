@@ -7,7 +7,7 @@
 [        ] thanks to Paul Weterings, Mat8861, Blackbear199, kevev and all the contributing users
 [        ] -------------------------------------------------------------------------------------
 [        ] 
-[        ] Job started at 08/12/2026 04:17:17
+[        ] Job started at 09/12/2026 04:41:38
 [  Debug ] 
 [  Debug ] Running  on: Unix 7.0.0.1020
 [  Debug ] Environment: 9.0.23
@@ -25,7 +25,7 @@
 [  Debug ] 
 [  Info  ] found: /config/yes.co.il.ini -- Revision 04
 [  Debug ] xmltv input file - /config/guide.xml - found
-[  Debug ] 60 superfluous shows removed
+[  Debug ] 59 superfluous shows removed
 [  Info  ] Found existing channel (xmltv_id=Bollywood Movies) in the config file
 [  Info  ] 
 [  Info  ] 
@@ -37,8 +37,6 @@
 [  Info  ] update requested for - 1 - out of - 1 - channels for 7 day(s)
 [        ] 
 [  Info  ] (   1/1   ) YES.CO.IL -- chan. (xmltv_id=Bollywood Movies) -- mode Incremental
-[  Debug ]    conflicting stoptime or duration in show starting at 08/12/2026 21:50
-[  Debug ]    stoptime 09/12/2026 00:00               corrected to 08/12/2026 23:20
 [  Debug ]    conflicting stoptime or duration in show starting at 09/12/2026 03:05
 [  Debug ]    stoptime 09/12/2026 05:25               corrected to 09/12/2026 05:05
 [  Debug ]    conflicting stoptime or duration in show starting at 10/12/2026 03:55
@@ -55,6 +53,8 @@
 [  Debug ]                                       to 13/12/2026 01:10
 [  Debug ]    conflicting stoptime or duration in show starting at 14/12/2026 02:55
 [  Debug ]    stoptime 14/12/2026 05:30               corrected to 14/12/2026 05:05
+[  Debug ]    conflicting stoptime or duration in show starting at 15/12/2026 03:20
+[  Debug ]    stoptime 15/12/2026 05:35               corrected to 15/12/2026 05:30
 [  Info  ] 
 [  Info  ]    Summary for update of       Bollywood Movies
 [  Info  ]      missing shows added       0
@@ -69,4 +69,4 @@
 [  Debug ] 69 new shows added
 [  Info  ] 
 [  Info  ] 
-[        ] Job finished at 08/12/2026 04:17:51 done in 34s
+[        ] Job finished at 09/12/2026 04:42:11 done in 33s
