@@ -5,39 +5,6 @@
     <icon src="https://www.yes.co.il/media/bsoc4ace/bollywood_movies.png" />
     <url>http://www.yes.co.il</url>
   </channel>
-  <programme start="20261209030500 +0000" stop="20261209050500 +0000" channel="Bollywood Movies">
-    <title lang="he">Akaash Vani</title>
-  </programme>
-  <programme start="20261209050500 +0000" stop="20261209070500 +0000" channel="Bollywood Movies">
-    <title lang="he">Rafoochakkar</title>
-  </programme>
-  <programme start="20261209070500 +0000" stop="20261209093000 +0000" channel="Bollywood Movies">
-    <title lang="he">Koyelaanchal</title>
-  </programme>
-  <programme start="20261209093000 +0000" stop="20261209113000 +0000" channel="Bollywood Movies">
-    <title lang="he">Hate Story 4</title>
-  </programme>
-  <programme start="20261209113000 +0000" stop="20261209132000 +0000" channel="Bollywood Movies">
-    <title lang="he">Jai Mummy Di</title>
-  </programme>
-  <programme start="20261209132000 +0000" stop="20261209155000 +0000" channel="Bollywood Movies">
-    <title lang="he">Baaghi 4</title>
-  </programme>
-  <programme start="20261209155000 +0000" stop="20261209190000 +0000" channel="Bollywood Movies">
-    <title lang="he">Veer-Zaara</title>
-  </programme>
-  <programme start="20261209190000 +0000" stop="20261209210000 +0000" channel="Bollywood Movies">
-    <title lang="he">Kanjoos Makhichoos</title>
-  </programme>
-  <programme start="20261209210000 +0000" stop="20261209232000 +0000" channel="Bollywood Movies">
-    <title lang="he">Bhool Bhulaiyaa 2</title>
-  </programme>
-  <programme start="20261209234500 +0000" stop="20261210021500 +0000" channel="Bollywood Movies">
-    <title lang="he">Vaastav: The Reality</title>
-  </programme>
-  <programme start="20261210021500 +0000" stop="20261210035500 +0000" channel="Bollywood Movies">
-    <title lang="he">Chor Chor Super Chor</title>
-  </programme>
   <programme start="20261210035500 +0000" stop="20261210052500 +0000" channel="Bollywood Movies">
     <title lang="he">Dillagi</title>
   </programme>
@@ -211,5 +178,35 @@
   </programme>
   <programme start="20261215210000 +0000" stop="20261215231500 +0000" channel="Bollywood Movies">
     <title lang="he">Satyameva Jayate</title>
+  </programme>
+  <programme start="20261216012000 +0000" stop="20261216033000 +0000" channel="Bollywood Movies">
+    <title lang="he">Article 15</title>
+  </programme>
+  <programme start="20261216033000 +0000" stop="20261216053500 +0000" channel="Bollywood Movies">
+    <title lang="he">Dream Girl</title>
+  </programme>
+  <programme start="20261216053500 +0000" stop="20261216074500 +0000" channel="Bollywood Movies">
+    <title lang="he">Chef</title>
+  </programme>
+  <programme start="20261216074500 +0000" stop="20261216094500 +0000" channel="Bollywood Movies">
+    <title lang="he">Hate Story 4</title>
+  </programme>
+  <programme start="20261216094500 +0000" stop="20261216122500 +0000" channel="Bollywood Movies">
+    <title lang="he">Qayamat: City Under Threat</title>
+  </programme>
+  <programme start="20261216122500 +0000" stop="20261216143000 +0000" channel="Bollywood Movies">
+    <title lang="he">Mumbai Saga</title>
+  </programme>
+  <programme start="20261216143000 +0000" stop="20261216164500 +0000" channel="Bollywood Movies">
+    <title lang="he">Bawaal</title>
+  </programme>
+  <programme start="20261216164500 +0000" stop="20261216190000 +0000" channel="Bollywood Movies">
+    <title lang="he">Khuda Haafiz</title>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216212500 +0000" channel="Bollywood Movies">
+    <title lang="he">Sonu Ke Titu Ki Sweety</title>
+  </programme>
+  <programme start="20261216212500 +0000" stop="20261216230500 +0000" channel="Bollywood Movies">
+    <title lang="he">The Signature</title>
   </programme>
 </tv>

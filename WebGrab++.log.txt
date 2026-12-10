@@ -7,9 +7,9 @@
 [        ] thanks to Paul Weterings, Mat8861, Blackbear199, kevev and all the contributing users
 [        ] -------------------------------------------------------------------------------------
 [        ] 
-[        ] Job started at 09/12/2026 04:41:38
+[        ] Job started at 10/12/2026 04:57:40
 [  Debug ] 
-[  Debug ] Running  on: Unix 7.0.0.1020
+[  Debug ] Running  on: Unix 7.0.0.1018
 [  Debug ] Environment: 9.0.23
 [        ] 
 [  Info  ] Checking Internet ..
@@ -37,8 +37,6 @@
 [  Info  ] update requested for - 1 - out of - 1 - channels for 7 day(s)
 [        ] 
 [  Info  ] (   1/1   ) YES.CO.IL -- chan. (xmltv_id=Bollywood Movies) -- mode Incremental
-[  Debug ]    conflicting stoptime or duration in show starting at 09/12/2026 03:05
-[  Debug ]    stoptime 09/12/2026 05:25               corrected to 09/12/2026 05:05
 [  Debug ]    conflicting stoptime or duration in show starting at 10/12/2026 03:55
 [  Debug ]    stoptime 10/12/2026 07:00               corrected to 10/12/2026 05:25
 [  Debug ]    skipped : fully overlapping show from 10/12/2026 23:35
@@ -55,18 +53,22 @@
 [  Debug ]    stoptime 14/12/2026 05:30               corrected to 14/12/2026 05:05
 [  Debug ]    conflicting stoptime or duration in show starting at 15/12/2026 03:20
 [  Debug ]    stoptime 15/12/2026 05:35               corrected to 15/12/2026 05:30
+[  Debug ]    skipped : fully overlapping show from 15/12/2026 23:05
+[  Debug ]                                       to 15/12/2026 01:20
+[  Debug ]    conflicting stoptime or duration in show starting at 16/12/2026 03:30
+[  Debug ]    stoptime 16/12/2026 05:40               corrected to 16/12/2026 05:35
 [  Info  ] 
 [  Info  ]    Summary for update of       Bollywood Movies
 [  Info  ]      missing shows added       0
 [  Info  ]      changed shows updated     0
-[  Info  ]      new shows added           69
+[  Info  ]      new shows added           68
 [  Info  ]      unchanged shows inspected 0
-[  Info  ]      total after update        69
+[  Info  ]      total after update        68
 
 [  Debug ] 
-[  Debug ] 69 shows in 1 channels
+[  Debug ] 68 shows in 1 channels
 [  Debug ] 0 updated shows
-[  Debug ] 69 new shows added
+[  Debug ] 68 new shows added
 [  Info  ] 
 [  Info  ] 
-[        ] Job finished at 09/12/2026 04:42:11 done in 33s
+[        ] Job finished at 10/12/2026 04:58:16 done in 36s
