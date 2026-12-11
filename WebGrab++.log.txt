@@ -7,9 +7,9 @@
 [        ] thanks to Paul Weterings, Mat8861, Blackbear199, kevev and all the contributing users
 [        ] -------------------------------------------------------------------------------------
 [        ] 
-[        ] Job started at 10/12/2026 04:57:40
+[        ] Job started at 11/12/2026 04:48:27
 [  Debug ] 
-[  Debug ] Running  on: Unix 7.0.0.1018
+[  Debug ] Running  on: Unix 7.0.0.1020
 [  Debug ] Environment: 9.0.23
 [        ] 
 [  Info  ] Checking Internet ..
@@ -37,38 +37,24 @@
 [  Info  ] update requested for - 1 - out of - 1 - channels for 7 day(s)
 [        ] 
 [  Info  ] (   1/1   ) YES.CO.IL -- chan. (xmltv_id=Bollywood Movies) -- mode Incremental
-[  Debug ]    conflicting stoptime or duration in show starting at 10/12/2026 03:55
-[  Debug ]    stoptime 10/12/2026 07:00               corrected to 10/12/2026 05:25
-[  Debug ]    skipped : fully overlapping show from 10/12/2026 23:35
-[  Debug ]                                       to 10/12/2026 01:55
-[  Debug ]    skipped : fully overlapping show from 11/12/2026 23:25
-[  Debug ]                                       to 11/12/2026 01:25
-[  Debug ]    conflicting stoptime or duration in show starting at 12/12/2026 01:25
-[  Debug ]    stoptime 12/12/2026 04:35               corrected to 12/12/2026 04:15
-[  Debug ]    conflicting stoptime or duration in show starting at 13/12/2026 03:05
-[  Debug ]    stoptime 13/12/2026 05:05               corrected to 13/12/2026 04:35
-[  Debug ]    skipped : fully overlapping show from 13/12/2026 22:55
-[  Debug ]                                       to 13/12/2026 01:10
-[  Debug ]    conflicting stoptime or duration in show starting at 14/12/2026 02:55
-[  Debug ]    stoptime 14/12/2026 05:30               corrected to 14/12/2026 05:05
-[  Debug ]    conflicting stoptime or duration in show starting at 15/12/2026 03:20
-[  Debug ]    stoptime 15/12/2026 05:35               corrected to 15/12/2026 05:30
-[  Debug ]    skipped : fully overlapping show from 15/12/2026 23:05
-[  Debug ]                                       to 15/12/2026 01:20
-[  Debug ]    conflicting stoptime or duration in show starting at 16/12/2026 03:30
-[  Debug ]    stoptime 16/12/2026 05:40               corrected to 16/12/2026 05:35
-[  Info  ] 
-[  Info  ]    Summary for update of       Bollywood Movies
-[  Info  ]      missing shows added       0
-[  Info  ]      changed shows updated     0
-[  Info  ]      new shows added           68
-[  Info  ]      unchanged shows inspected 0
-[  Info  ]      total after update        68
-
+[Warning ] error downloading page: Response status code does not indicate success: 403 (Forbidden).
+[Warning ] error downloading page: Response status code does not indicate success: 403 (Forbidden).
+[Warning ] error downloading page: Response status code does not indicate success: 403 (Forbidden).
+[Warning ] error downloading page: Response status code does not indicate success: 403 (Forbidden).
+[Warning ] error downloading page: Response status code does not indicate success: 403 (Forbidden).
+[Warning ] error downloading page: Response status code does not indicate success: 403 (Forbidden).
+[Warning ] error downloading page: Response status code does not indicate success: 403 (Forbidden).
+[Warning ] error downloading page: Response status code does not indicate success: 403 (Forbidden).
+[Error   ] Unable to update channel Bollywood Movies
+[Critical] Generic syntax exception:
+[Critical]    message: 
+[Error   ] no index page data received from Bollywood Movies
+[Error   ] unable to update channel, try again later
+[  Info  ] Existing guide data restored!
 [  Debug ] 
-[  Debug ] 68 shows in 1 channels
+[  Debug ] 59 shows in 1 channels
 [  Debug ] 0 updated shows
-[  Debug ] 68 new shows added
+[  Debug ] 0 new shows added
 [  Info  ] 
 [  Info  ] 
-[        ] Job finished at 10/12/2026 04:58:16 done in 36s
+[        ] Job finished at 11/12/2026 04:48:57 done in 29s

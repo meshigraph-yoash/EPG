@@ -5,33 +5,6 @@
     <icon src="https://www.yes.co.il/media/bsoc4ace/bollywood_movies.png" />
     <url>http://www.yes.co.il</url>
   </channel>
-  <programme start="20261210035500 +0000" stop="20261210052500 +0000" channel="Bollywood Movies">
-    <title lang="he">Dillagi</title>
-  </programme>
-  <programme start="20261210052500 +0000" stop="20261210072500 +0000" channel="Bollywood Movies">
-    <title lang="he">Mary Kom</title>
-  </programme>
-  <programme start="20261210072500 +0000" stop="20261210095500 +0000" channel="Bollywood Movies">
-    <title lang="he">Bombay Velvet</title>
-  </programme>
-  <programme start="20261210095500 +0000" stop="20261210122500 +0000" channel="Bollywood Movies">
-    <title lang="he">Dil Ka Rishta</title>
-  </programme>
-  <programme start="20261210122500 +0000" stop="20261210143000 +0000" channel="Bollywood Movies">
-    <title lang="he">The Ghazi Attack</title>
-  </programme>
-  <programme start="20261210143000 +0000" stop="20261210165000 +0000" channel="Bollywood Movies">
-    <title lang="he">Te3n</title>
-  </programme>
-  <programme start="20261210165000 +0000" stop="20261210190000 +0000" channel="Bollywood Movies">
-    <title lang="he">De Dhakka 2</title>
-  </programme>
-  <programme start="20261210190000 +0000" stop="20261210212000 +0000" channel="Bollywood Movies">
-    <title lang="he">Band Baaja Baaraat</title>
-  </programme>
-  <programme start="20261210212000 +0000" stop="20261210234500 +0000" channel="Bollywood Movies">
-    <title lang="he">Manikarnika: The Queen Of Jhansi</title>
-  </programme>
   <programme start="20261211015500 +0000" stop="20261211041500 +0000" channel="Bollywood Movies">
     <title lang="he">Thappad</title>
   </programme>
