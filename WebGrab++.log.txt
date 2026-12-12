@@ -7,14 +7,16 @@
 [        ] thanks to Paul Weterings, Mat8861, Blackbear199, kevev and all the contributing users
 [        ] -------------------------------------------------------------------------------------
 [        ] 
-[        ] Job started at 11/12/2026 04:48:27
+[        ] Job started at 12/12/2026 04:41:23
 [  Debug ] 
 [  Debug ] Running  on: Unix 7.0.0.1020
 [  Debug ] Environment: 9.0.23
 [        ] 
 [  Info  ] Checking Internet ..
 [  Info  ] Single timezones file created at : /config/timezonesdata.txt
-[  Info  ] siteini.pack is uptodate !
+[  Info  ] siteini.pack update :
+[  Info  ] -  Updated programy-tv.cz.channels.xml to /config/siteini.pack/Czech Republic
+[  Info  ] -  Updated programy-tv.cz.ini to /config/siteini.pack/Czech Republic
 [  Info  ] Using timezone file: /config/timezonesdata.txt
 [  Info  ] Reading config file: /config/WebGrab++.config.xml
 [  Info  ] For License request/update data, see WGLicense.log.txt
@@ -25,7 +27,7 @@
 [  Debug ] 
 [  Info  ] found: /config/yes.co.il.ini -- Revision 04
 [  Debug ] xmltv input file - /config/guide.xml - found
-[  Debug ] 59 superfluous shows removed
+[  Debug ] 51 superfluous shows removed
 [  Info  ] Found existing channel (xmltv_id=Bollywood Movies) in the config file
 [  Info  ] 
 [  Info  ] 
@@ -52,9 +54,9 @@
 [Error   ] unable to update channel, try again later
 [  Info  ] Existing guide data restored!
 [  Debug ] 
-[  Debug ] 59 shows in 1 channels
+[  Debug ] 51 shows in 1 channels
 [  Debug ] 0 updated shows
 [  Debug ] 0 new shows added
 [  Info  ] 
 [  Info  ] 
-[        ] Job finished at 11/12/2026 04:48:57 done in 29s
+[        ] Job finished at 12/12/2026 04:41:52 done in 28s

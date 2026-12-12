@@ -5,30 +5,6 @@
     <icon src="https://www.yes.co.il/media/bsoc4ace/bollywood_movies.png" />
     <url>http://www.yes.co.il</url>
   </channel>
-  <programme start="20261211015500 +0000" stop="20261211041500 +0000" channel="Bollywood Movies">
-    <title lang="he">Thappad</title>
-  </programme>
-  <programme start="20261211070000 +0000" stop="20261211090000 +0000" channel="Bollywood Movies">
-    <title lang="he">Radhe</title>
-  </programme>
-  <programme start="20261211090000 +0000" stop="20261211113000 +0000" channel="Bollywood Movies">
-    <title lang="he">Barsaat 2005</title>
-  </programme>
-  <programme start="20261211113000 +0000" stop="20261211140500 +0000" channel="Bollywood Movies">
-    <title lang="he">Kachche Dhaage</title>
-  </programme>
-  <programme start="20261211140500 +0000" stop="20261211164500 +0000" channel="Bollywood Movies">
-    <title lang="he">Fighter</title>
-  </programme>
-  <programme start="20261211164500 +0000" stop="20261211190000 +0000" channel="Bollywood Movies">
-    <title lang="he">Kis Kisko Pyaar Karoon</title>
-  </programme>
-  <programme start="20261211190000 +0000" stop="20261211210000 +0000" channel="Bollywood Movies">
-    <title lang="he">Sky Force</title>
-  </programme>
-  <programme start="20261211210000 +0000" stop="20261211233500 +0000" channel="Bollywood Movies">
-    <title lang="he">Chhaava</title>
-  </programme>
   <programme start="20261212012500 +0000" stop="20261212041500 +0000" channel="Bollywood Movies">
     <title lang="he">Hum Aapke Hain Koun...</title>
   </programme>
