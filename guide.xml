@@ -5,36 +5,6 @@
     <icon src="https://www.yes.co.il/media/bsoc4ace/bollywood_movies.png" />
     <url>http://www.yes.co.il</url>
   </channel>
-  <programme start="20261212012500 +0000" stop="20261212041500 +0000" channel="Bollywood Movies">
-    <title lang="he">Hum Aapke Hain Koun...</title>
-  </programme>
-  <programme start="20261212041500 +0000" stop="20261212065500 +0000" channel="Bollywood Movies">
-    <title lang="he">The Power</title>
-  </programme>
-  <programme start="20261212065500 +0000" stop="20261212090500 +0000" channel="Bollywood Movies">
-    <title lang="he">Loveyatri</title>
-  </programme>
-  <programme start="20261212090500 +0000" stop="20261212110500 +0000" channel="Bollywood Movies">
-    <title lang="he">Bank Chor</title>
-  </programme>
-  <programme start="20261212110500 +0000" stop="20261212134500 +0000" channel="Bollywood Movies">
-    <title lang="he">Dangal</title>
-  </programme>
-  <programme start="20261212134500 +0000" stop="20261212165000 +0000" channel="Bollywood Movies">
-    <title lang="he">RRR (Hindi)</title>
-  </programme>
-  <programme start="20261212165000 +0000" stop="20261212190000 +0000" channel="Bollywood Movies">
-    <title lang="he">Kesari Chapter 2</title>
-  </programme>
-  <programme start="20261212190000 +0000" stop="20261212210500 +0000" channel="Bollywood Movies">
-    <title lang="he">Lost</title>
-  </programme>
-  <programme start="20261212210500 +0000" stop="20261212232500 +0000" channel="Bollywood Movies">
-    <title lang="he">Stree 2: Sarkate Ka Aatank</title>
-  </programme>
-  <programme start="20261212232500 +0000" stop="20261213010000 +0000" channel="Bollywood Movies">
-    <title lang="he">Tigers</title>
-  </programme>
   <programme start="20261213010000 +0000" stop="20261213030500 +0000" channel="Bollywood Movies">
     <title lang="he">Babumoshai Bandookbaaz</title>
   </programme>
