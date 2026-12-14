@@ -7,7 +7,7 @@
 [        ] thanks to Paul Weterings, Mat8861, Blackbear199, kevev and all the contributing users
 [        ] -------------------------------------------------------------------------------------
 [        ] 
-[        ] Job started at 13/12/2026 04:58:48
+[        ] Job started at 14/12/2026 04:57:46
 [  Debug ] 
 [  Debug ] Running  on: Unix 7.0.0.1020
 [  Debug ] Environment: 9.0.23
@@ -25,7 +25,7 @@
 [  Debug ] 
 [  Info  ] found: /config/yes.co.il.ini -- Revision 04
 [  Debug ] xmltv input file - /config/guide.xml - found
-[  Debug ] 41 superfluous shows removed
+[  Debug ] 31 superfluous shows removed
 [  Info  ] Found existing channel (xmltv_id=Bollywood Movies) in the config file
 [  Info  ] 
 [  Info  ] 
@@ -52,9 +52,9 @@
 [Error   ] unable to update channel, try again later
 [  Info  ] Existing guide data restored!
 [  Debug ] 
-[  Debug ] 41 shows in 1 channels
+[  Debug ] 31 shows in 1 channels
 [  Debug ] 0 updated shows
 [  Debug ] 0 new shows added
 [  Info  ] 
 [  Info  ] 
-[        ] Job finished at 13/12/2026 04:59:17 done in 28s
+[        ] Job finished at 14/12/2026 04:58:17 done in 31s

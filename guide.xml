@@ -5,36 +5,6 @@
     <icon src="https://www.yes.co.il/media/bsoc4ace/bollywood_movies.png" />
     <url>http://www.yes.co.il</url>
   </channel>
-  <programme start="20261213010000 +0000" stop="20261213030500 +0000" channel="Bollywood Movies">
-    <title lang="he">Babumoshai Bandookbaaz</title>
-  </programme>
-  <programme start="20261213030500 +0000" stop="20261213043500 +0000" channel="Bollywood Movies">
-    <title lang="he">Kedarnath</title>
-  </programme>
-  <programme start="20261213043500 +0000" stop="20261213072500 +0000" channel="Bollywood Movies">
-    <title lang="he">Doli Saja Ke Rakhna 1998</title>
-  </programme>
-  <programme start="20261213072500 +0000" stop="20261213100500 +0000" channel="Bollywood Movies">
-    <title lang="he">83</title>
-  </programme>
-  <programme start="20261213100500 +0000" stop="20261213122000 +0000" channel="Bollywood Movies">
-    <title lang="he">Ghayal Once Again</title>
-  </programme>
-  <programme start="20261213122000 +0000" stop="20261213144500 +0000" channel="Bollywood Movies">
-    <title lang="he">Runway 34</title>
-  </programme>
-  <programme start="20261213144500 +0000" stop="20261213164500 +0000" channel="Bollywood Movies">
-    <title lang="he">Shimla Mirchi</title>
-  </programme>
-  <programme start="20261213164500 +0000" stop="20261213190000 +0000" channel="Bollywood Movies">
-    <title lang="he">Lucky: No Time for Love</title>
-  </programme>
-  <programme start="20261213190000 +0000" stop="20261213212500 +0000" channel="Bollywood Movies">
-    <title lang="he">Chowk</title>
-  </programme>
-  <programme start="20261213212500 +0000" stop="20261213232500 +0000" channel="Bollywood Movies">
-    <title lang="he">Bad Boy</title>
-  </programme>
   <programme start="20261214011000 +0000" stop="20261214025500 +0000" channel="Bollywood Movies">
     <title lang="he">102 Not Out</title>
   </programme>
