@@ -5,36 +5,6 @@
     <icon src="https://www.yes.co.il/media/bsoc4ace/bollywood_movies.png" />
     <url>http://www.yes.co.il</url>
   </channel>
-  <programme start="20261215010500 +0000" stop="20261215032000 +0000" channel="Bollywood Movies">
-    <title lang="he">Batla House</title>
-  </programme>
-  <programme start="20261215032000 +0000" stop="20261215053000 +0000" channel="Bollywood Movies">
-    <title lang="he">Bhoomi</title>
-  </programme>
-  <programme start="20261215053000 +0000" stop="20261215074000 +0000" channel="Bollywood Movies">
-    <title lang="he">Bhaiaji Superhit</title>
-  </programme>
-  <programme start="20261215074000 +0000" stop="20261215095500 +0000" channel="Bollywood Movies">
-    <title lang="he">Laila Majnu 2018</title>
-  </programme>
-  <programme start="20261215095500 +0000" stop="20261215121000 +0000" channel="Bollywood Movies">
-    <title lang="he">Bangistan</title>
-  </programme>
-  <programme start="20261215121000 +0000" stop="20261215145000 +0000" channel="Bollywood Movies">
-    <title lang="he">Kaho Naa... Pyaar Hai</title>
-  </programme>
-  <programme start="20261215145000 +0000" stop="20261215164000 +0000" channel="Bollywood Movies">
-    <title lang="he">Raksha Bandhan</title>
-  </programme>
-  <programme start="20261215164000 +0000" stop="20261215190000 +0000" channel="Bollywood Movies">
-    <title lang="he">Antim: The Final Truth</title>
-  </programme>
-  <programme start="20261215190000 +0000" stop="20261215210000 +0000" channel="Bollywood Movies">
-    <title lang="he">Good Luck Jerry</title>
-  </programme>
-  <programme start="20261215210000 +0000" stop="20261215231500 +0000" channel="Bollywood Movies">
-    <title lang="he">Satyameva Jayate</title>
-  </programme>
   <programme start="20261216012000 +0000" stop="20261216033000 +0000" channel="Bollywood Movies">
     <title lang="he">Article 15</title>
   </programme>
